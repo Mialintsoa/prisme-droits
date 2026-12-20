@@ -351,3 +351,38 @@ body:has(dialog[open]){overscroll-behavior:none}
  .auth-help{margin-top:12px;padding-top:12px}.auth-help .meta{display:inline}
  .auth-help .textlink{margin-left:6px}.auth .login-links{margin-top:8px}
 }
+
+.gate{background:#edf5ff;min-height:calc(100dvh - var(--nav));display:flex;flex-direction:column;align-items:center;justify-content:center;padding:44px 5vw 22px}
+.gate-inner{width:min(1060px,100%);display:grid;grid-template-columns:.95fr 1.05fr;background:white;box-shadow:0 12px 60px #1e48831a;border-radius:28px;overflow:hidden}
+.gate-intro{position:relative;isolation:isolate;padding:48px 36px 320px;background:#d9edff;overflow:hidden}
+.gate-intro>span{display:inline-flex;align-items:center;gap:8px;font-size:.93rem;color:#174eae;font-weight:700}
+.gate-intro h1{font-size:clamp(2.5rem,4vw,3.7rem);margin-top:22px;line-height:1.06}
+.gate-intro img{position:absolute;width:100%;height:65%;object-fit:cover;object-position:62% bottom;bottom:0;left:0;z-index:-1;mask-image:linear-gradient(transparent,#000 18%)}
+.gate-panel{padding:36px clamp(25px,4vw,52px);overflow:visible}
+.gate-panel .section-icon{display:none}
+.gate-panel .auth h2{margin-top:20px}
+.access-tabs{display:flex;gap:6px;padding:5px;border-radius:14px;background:#eff4fb}
+.access-tabs button{border-radius:10px;display:flex;align-items:center;justify-content:center;gap:7px;color:var(--dim);font-weight:650;font-size:.95rem;flex:1;padding:11px 5px}
+.access-tabs button[aria-pressed=true]{background:white;color:var(--blue);box-shadow:0 2px 6px #11315c1c}
+.gate-panel .auth-help details{border:0}
+.gate-panel .auth-help summary{padding:6px 0;font-size:.93rem;color:var(--blue)}
+.gate-panel .auth-help summary:after{margin-left:9px}
+.gate-panel input[readonly]{background:#f2f6fb!important;color:var(--dim)}
+.gate-danger{text-align:center;color:#43516b;font-size:.87rem;line-height:1.5;margin:22px auto 0;max-width:680px}
+.admin-tools{padding:15px 20px;border:1px solid #cddfff;border-radius:18px;background:#f5f9ff}
+.admin-tools h3,.admin-tools .btn{margin-top:0}
+.admin-tools details{margin-top:14px}
+.admin-tools details summary{font-size:.97rem}
+.admin-tools form .btn{margin-top:12px}
+#invitation-key{display:block;line-height:1.6;user-select:all;font-size:1rem;margin-top:10px;font-weight:bold;overflow-wrap:anywhere}
+#issued .note{background:white;border:1px solid #cddfff}
+@media(max-width:815px){
+ .gate{padding:18px 4% 26px;justify-content:flex-start}
+ .gate-inner{max-width:515px;display:block;border-radius:22px}
+ .gate-intro{padding:22px 24px;background:linear-gradient(105deg,#e2f1ff,#d4eaff)}
+ .gate-intro img{height:100%;width:42%;mask-image:linear-gradient(to right,transparent,#000 45%);left:auto;right:0}
+ .gate-intro h1{font-size:1.6rem;max-width:62%;margin-top:6px}
+ .gate-intro>span{font-size:.82rem}.gate-panel{padding:20px 22px}
+ .access-tabs button{font-size:.89rem;gap:5px}.gate-panel .auth h2{margin-top:15px}
+}
+@media(max-width:400px){.gate-panel{padding:16px}.access-tabs i{display:none}.gate-intro{padding:18px 16px}.gate-intro h1{font-size:1.43rem}.admin-tools{padding:14px}}

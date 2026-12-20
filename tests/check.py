@@ -2,7 +2,7 @@
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from threading import Thread
 from pathlib import Path
-import os, json, shutil, sys
+import os, json, shutil, sys, secrets, subprocess
 from playwright.sync_api import sync_playwright
 
 root=Path(__file__).resolve().parents[1]
@@ -14,7 +14,7 @@ class Handler(SimpleHTTPRequestHandler):
         for h in headers:self.send_header(h['key'],h['value'])
         super().end_headers()
 
-def check(url):
+def check(url,temp=None):
  with sync_playwright() as pw:
     browser=pw.chromium.launch(executable_path=shutil.which('chromium'),headless=True)
     ctx=browser.new_context(locale='fr-FR',reduced_motion='reduce')
@@ -31,8 +31,33 @@ def check(url):
         assert page.evaluate('[...document.querySelectorAll(".panelbody,.panelbar,.bar")].every(x=>x.scrollWidth<=x.clientWidth+1)'),label
     page.goto(url,wait_until='networkidle')
     print('startup',errors,flush=True)
-    assert page.locator('.card').count()==4
+    assert page.locator('.card').count()==0
     assert not page.evaluate('navigator.serviceWorker.controller')
+    assert page.evaluate('localStorage.length+sessionStorage.length')==0
+    assert page.locator('.gate').count()==1
+    assert page.evaluate('Object.values(GATE).every(t=>Object.keys(t).join()==="ui")')
+    for code in ['es','en','fr']:
+        page.select_option('header select',code)
+        page.click('[data-area=admin]')
+        assert page.input_value('#username')=='admin'
+        page.click('[data-area=member]')
+        fit(code)
+    if not temp:
+        assert not errors,errors
+        print('Private login page OK')
+        browser.close()
+        return
+    page.click('[data-area=admin]')
+    page.fill('#password',temp)
+    page.click('#account-form [type=submit]')
+    page.fill('#current',temp)
+    pw=secrets.token_urlsafe(25)
+    page.fill('#password',pw)
+    page.fill('#confirm',pw)
+    page.click('#account-form [type=submit]')
+    page.wait_for_selector('#recovery-key')
+    page.click('#close')
+    assert page.locator('.card').count()==4
     page.set_viewport_size({'width':1390,'height':970})
     snap('desktop')
     for lang in ('fr','es','en'):
@@ -76,7 +101,13 @@ def check(url):
         page.press('#target-language','Escape')
         page.wait_for_selector('.clock')
         assert page.locator('#root').count()==0
+        assert page.evaluate('sessionStorage.length')==0
         page.reload(wait_until='networkidle')
+        page.click('[data-area=admin]')
+        page.fill('#password',pw)
+        page.click('#account-form [type=submit]')
+        page.wait_for_selector('#signout')
+        page.click('#close')
     result=page.evaluate("""() => {
       let errors=[],n=0;
       for (const l of locales){
@@ -94,30 +125,18 @@ def check(url):
     }""")
     print('Directory checks',result[0],result[1][:5],flush=True)
     assert result==[2160,[]]
-    assert page.evaluate('localStorage.length+sessionStorage.length')==0
+    assert page.evaluate('localStorage.length')==0
     assert not any('cameroun' in v or 'france' in v for v in network)
     page.click('.toolbox [data-open="offline"]')
-    page.click('#offline-toggle')
-    page.wait_for_selector('[data-mode="off"]',timeout=15000)
-    ctx.set_offline(True)
-    page.reload()
-    page.click('.intro [data-open="urgent"]')
-    page.fill('#search','Canada')
-    page.click('[data-select="CA"]')
-    assert page.locator('[href="tel:911"]').count()
-    page.click('#close')
-    ctx.set_offline(False)
-    page.click('.toolbox [data-open="offline"]')
-    page.click('#offline-toggle')
-    page.wait_for_selector('[data-mode="on"]')
+    assert not page.locator('#offline-toggle').count()
     assert page.evaluate('caches.keys()')==[]
     assert not errors,errors[:4]
-    print('Passed mobile, desktop, navigation, languages, privacy and offline checks.')
+    print('Passed mobile, desktop, navigation, languages, privacy and gated checks.')
     browser.close()
 if __name__=='__main__':
  if len(sys.argv)>1:check(sys.argv[1])
  else:
-    with ThreadingHTTPServer(('127.0.0.1',0),Handler) as server:
-        Thread(target=server.serve_forever,daemon=True).start()
-        try:check(f'http://127.0.0.1:{server.server_port}/')
-        finally:server.shutdown()
+    temp=secrets.token_urlsafe(24)
+    with subprocess.Popen(['node','tests/loopback.mjs'],cwd=root,env={**os.environ,'TEST_ADMIN':temp},stdout=subprocess.PIPE,text=True) as proc:
+        try:check(proc.stdout.readline().strip()+'/',temp)
+        finally:proc.terminate()

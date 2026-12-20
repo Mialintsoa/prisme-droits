@@ -1,5 +1,5 @@
-"""Generate Prisme with Python 3.10+ and its standard library. The optional account API is deployed separately."""
-import json, shutil, re, hashlib
+"""Generate Prisme with Python 3.10+ and its standard library. Only the server returns the protected directory."""
+import json, shutil, re
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -71,7 +71,17 @@ def build():
     for h in local.values():
         if 'calls' in h:h['calls']=[[phone_names.get(k,k),v] for k,v in h['calls']]
     data=dict(lang=lang,regions=regions,local=local,rules=rules)
-    code='const DB='+compact(data)+';\n'
+    (ROOT/'server').mkdir(exist_ok=True)
+    (ROOT/'server/content.json').write_text(compact(data)+'\n',encoding='utf8')
+    # The static shell has only the labels needed by the access screen.
+    gate_keys = set('''title home exit escape language privacy sessionPrivacy accountPrivacy sharedP
+        login account signIn register forgot recover changePass loginP registerP username nameHint
+        password oldPass newPass passHint retype passMismatch showPass hidePass codeTitle codeP codeDone
+        recoverP changeP logout loggedOut deleteAccount deleteP deleted cancel sessionP authDenied authTaken
+        authExpired authSlow authError authConflict authOffline authWait'''.split())
+    gate_keys.update(k for k in ui['fr'] if k.startswith('gate'))
+    gate={l:{'ui':{k:ui[l][k] for k in sorted(gate_keys)}} for l in LANGS}
+    code='const GATE='+compact(gate)+';\n'
     files={'data.js':code,'account.js':read(SRC/'account.js'),'app.js':read(SRC/'app.js'),'style.css':read(SRC/'style.css'),
            'index.html':read(SRC/'index.html'),'manifest.webmanifest':read(SRC/'manifest.webmanifest')}
     assets=sorted((SRC/'assets').iterdir())
@@ -79,10 +89,6 @@ def build():
     (OUT/'assets').mkdir(exist_ok=True)
     for p in assets:shutil.copyfile(p,OUT/'assets'/p.name)
     for name,value in files.items():(OUT/name).write_text(value,encoding='utf8')
-    cache=['./'+k for k in files]+['./assets/'+p.name for p in assets if p.suffix!='.txt']
-    h=hashlib.sha256()
-    for f in cache: h.update((OUT/f).read_bytes())
-    worker=read(SRC/'sw.js').replace('@@VERSION@@',h.hexdigest()[:16]).replace('@@FILES@@',compact(cache))
-    (OUT/'sw.js').write_text(worker,encoding='utf8')
+    (OUT/'sw.js').write_text(read(SRC/'sw.js'),encoding='utf8')
     print(len(regions),'countries and territories,',len(rules['guides']),'guides,',len(urls),'sources,',len(lang),'languages')
 if __name__=='__main__': build()

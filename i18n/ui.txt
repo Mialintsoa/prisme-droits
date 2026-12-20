@@ -15,7 +15,7 @@ intro|Découvrez les droits des personnes LGBT+ et trouvez de l’aide face aux 
 alt|Quatre personnes réunies devant un drapeau arc-en-ciel.|Four people standing together in front of a rainbow flag.|Cuatro personas juntas frente a una bandera arcoíris.
 mine|Mes droits par pays|Rights by country|Derechos por país
 urgent|Aide urgente|Urgent help|Ayuda urgente
-noAccount|Accès sans compte|No account required|Acceso sin cuenta
+noAccount|Espace privé|Private area|Espacio privado
 noGeo|Sans géolocalisation|No location tracking|Sin geolocalización
 situation|Quelle est votre situation ?|What’s happening?|¿Qué está pasando?
 all|Tous les guides|All guides|Todas las guías
@@ -97,8 +97,8 @@ phrase4|Je voudrais parler sans la personne qui m’accompagne. J’ai besoin d�
 phrase5|Avant de donner mon nom, je veux savoir ce qui restera confidentiel et ce qui doit être signalé.|Before giving my name, I need to know what stays confidential and what must be reported.|Antes de dar mi nombre, necesito saber qué será confidencial y qué se debe comunicar.
 phrase|Phrase|Phrase|Frase
 install|Installer Prisme|Install Prisme|Instalar Prisme
-offline|Mode hors ligne|Offline mode|Modo sin conexión
-offlineP|Enregistrez tous les guides, lois et numéros sur cet appareil. Cette copie est facultative et visible dans les réglages du navigateur. Les liens externes nécessitent une connexion.|Save all guides, laws and numbers on this device. This optional copy is visible in browser settings. External links need internet access.|Guarda todas las guías, leyes y números en este dispositivo. Esta copia opcional aparece en los ajustes del navegador. Los enlaces externos requieren internet.
+offline|Accès en ligne|Online access|Acceso en línea
+offlineP|Une connexion Internet est nécessaire pour ouvrir les guides. Les anciennes copies hors ligne peuvent rester sur un appareil qui n’a pas été reconnecté.|Internet is required to open the guides. Old offline copies may remain on devices that have not gone back online.|Se necesita Internet para abrir las guías. Las copias antiguas pueden permanecer en dispositivos que no se hayan vuelto a conectar.
 device|Utilisez cette option uniquement sur un appareil sûr. L’icône reste visible après une sortie rapide. Pour la retirer, désinstallez l’application depuis votre appareil.|Use only on a safe device. The icon stays visible after quick exit. To remove it, uninstall the app on your device.|Usa esta opción solo en un dispositivo seguro. El icono seguirá visible tras la salida rápida. Para quitarlo, desinstala la aplicación.
 installHow|Sur iPhone ou iPad, dans Safari, touchez Partager puis Sur l’écran d’accueil. Sur Android ou ordinateur, ouvrez le menu du navigateur et choisissez Installer l’application si cette option existe. Activez ensuite la copie hors ligne dans l’application installée.|On iPhone or iPad, in Safari choose Share, then Add to Home Screen. On Android or desktop, open the browser menu and choose Install app if offered. Then enable offline access inside the installed app.|En iPhone o iPad, en Safari elige Compartir y Añadir a pantalla de inicio. En Android u ordenador, abre el menú del navegador y elige Instalar aplicación si aparece. Activa la copia sin conexión dentro de la aplicación instalada.
 installed|Prisme est installé sur cet appareil.|Prisme is installed on this device.|Prisme está instalado en este dispositivo.
@@ -110,7 +110,7 @@ removed|Copie hors ligne supprimée.|Offline copy removed.|Copia sin conexión e
 failed|Opération impossible. Vérifiez la connexion et les autorisations du navigateur.|Unable to complete. Check your connection and browser permissions.|No se pudo completar. Revisa la conexión y los permisos del navegador.
 unavailable|Ce navigateur ne permet pas la copie hors ligne.|Offline saving is unavailable in this browser.|Este navegador no permite guardar sin conexión.
 disconnected|Hors ligne. Les liens externes nécessitent une connexion.|Offline. External links require a connection.|Sin conexión. Los enlaces externos requieren internet.
-deviceTools|Installation et accès hors ligne|Install and use offline|Instalación y acceso sin conexión
+deviceTools|Installer Prisme|Install Prisme|Instalar Prisme
 searchGuide|Rechercher un guide|Search guides|Buscar una guía
 noGuide|Aucun guide trouvé. Essayez un autre mot.|No matching guides. Try another word.|No se encontraron guías. Prueba otra palabra.
 victim|Aide aux victimes|Victim support|Ayuda a víctimas
@@ -132,7 +132,7 @@ amob|Ambulance (mobile)|Ambulance (mobile)|Ambulancia (móvil)
 pmob|Police (mobile)|Police (mobile)|Policía (móvil)
 town|Police en ville|Urban police|Policía urbana
 
-# Comptes facultatifs
+# Comptes
 login|Connexion|Sign in|Iniciar sesión
 account|Mon compte|My account|Mi cuenta
 signIn|Se connecter|Sign in|Iniciar sesión
@@ -140,8 +140,8 @@ register|Créer un compte|Create account|Crear una cuenta
 forgot|Mot de passe oublié ?|Forgot your password?|¿Olvidaste tu contraseña?
 recover|Réinitialiser le mot de passe|Reset password|Restablecer contraseña
 changePass|Changer le mot de passe|Change password|Cambiar contraseña
-loginP|Connectez-vous pour retrouver vos guides favoris. L’aide et les informations restent accessibles sans compte.|Sign in to find your saved guides. Help and information are always available without an account.|Inicia sesión para ver tus guías favoritas. La ayuda y la información siempre están disponibles sin cuenta.
-registerP|Choisissez un pseudonyme inédit, sans lien avec votre identité. Aucune adresse e-mail n’est nécessaire.|Choose a new username unrelated to your identity. No email address is needed.|Elige un seudónimo nuevo que no revele tu identidad. No necesitas correo electrónico.
+loginP|Utilisez le pseudonyme et le mot de passe de votre compte.|Enter your username and password.|Introduce tu seudónimo y contraseña.
+registerP|L’accès nécessite une invitation de l’administrateur. Choisissez un pseudonyme sans lien avec votre identité.|You need an invitation from the administrator. Choose a username unrelated to your identity.|Necesitas una invitación del administrador. Elige un seudónimo que no revele tu identidad.
 username|Pseudonyme|Username|Seudónimo
 nameHint|3 à 30 caractères. Lettres de A à Z, chiffres, point, tiret ou tiret bas.|3 to 30 characters. Use A–Z, numbers, dots, hyphens or underscores.|De 3 a 30 caracteres. Usa letras de la A a la Z, números, puntos, guiones o guiones bajos.
 password|Mot de passe|Password|Contraseña
@@ -169,7 +169,7 @@ saveGuide|Ajouter aux favoris|Save guide|Guardar en favoritos
 unsaveGuide|Retirer des favoris|Remove from saved guides|Quitar de favoritos
 noSaved|Ouvrez un guide et choisissez « Ajouter aux favoris » pour le retrouver ici.|Open a guide and choose “Save guide” to find it here.|Abre una guía y elige «Guardar en favoritos» para verla aquí.
 browseGuides|Voir les guides|Browse guides|Ver guías
-accountPrivacy|Le compte est facultatif. Prisme conserve sur le serveur votre pseudonyme, des empreintes de sécurité et les favoris que vous ajoutez. Les favoris peuvent révéler une situation sensible. Vous pouvez les retirer ou supprimer le compte à tout moment.|Accounts are optional. Prisme stores your username, security hashes and guides you explicitly save on the server. Saved guides may reveal sensitive circumstances. You can remove them or delete your account at any time.|La cuenta es opcional. Prisme guarda en el servidor tu seudónimo, huellas de seguridad y las guías que guardes como favoritas. Los favoritos pueden revelar situaciones delicadas. Puedes quitarlos o eliminar tu cuenta en cualquier momento.
+accountPrivacy|Prisme conserve sur le serveur votre pseudonyme, des empreintes de sécurité et les favoris que vous ajoutez. Les favoris peuvent révéler une situation sensible. Vous pouvez les retirer ou supprimer le compte à tout moment.|Prisme stores your username, security hashes and guides you explicitly save on the server. Saved guides may reveal sensitive circumstances. You can remove them or delete your account at any time.|Prisme guarda en el servidor tu seudónimo, huellas de seguridad y las guías que guardes como favoritas. Los favoritos pueden revelar situaciones delicadas. Puedes quitarlos o eliminar tu cuenta en cualquier momento.
 sessionPrivacy|La connexion utilise un cookie de session et une clé temporaire dans l’onglet. La sortie rapide efface cette clé, même hors ligne. Sur un appareil partagé, évitez d’enregistrer vos identifiants dans le navigateur.|Sign-in uses a session cookie and a temporary key in this tab. Quick exit clears the key even offline. On a shared device, avoid saving credentials in the browser.|La sesión utiliza una cookie y una clave temporal en esta pestaña. La salida rápida borra la clave incluso sin conexión. En un dispositivo compartido, evita guardar las credenciales en el navegador.
 authDenied|Vérifiez vos identifiants et réessayez.|Check your credentials and try again.|Comprueba tus datos e inténtalo de nuevo.
 authTaken|Ce pseudonyme est indisponible. Choisissez-en un autre.|This username is unavailable. Choose another one.|Este seudónimo no está disponible. Elige otro.
@@ -177,5 +177,29 @@ authExpired|La session a expiré. Veuillez vous reconnecter.|Your session has ex
 authSlow|Trop de tentatives. Réessayez dans 5 minutes.|Too many attempts. Please try again in 5 minutes.|Demasiados intentos. Vuelve a intentarlo en 5 minutos.
 authError|Compte inaccessible pour le moment. Vérifiez votre connexion et réessayez.|Account unavailable. Check your connection and try again.|La cuenta no está disponible. Revisa tu conexión e inténtalo de nuevo.
 authConflict|Le compte a changé. Rechargez la page avant de réessayer.|The account has changed. Reload before trying again.|La cuenta ha cambiado. Recarga la página y vuelve a intentarlo.
-authOffline|La connexion au compte nécessite Internet. Les guides restent disponibles ici.|Signing in requires internet access. You can still use the guides here.|Necesitas Internet para iniciar sesión. Las guías siguen disponibles aquí.
+authOffline|Connectez-vous à Internet pour accéder à votre compte.|Connect to the internet to access your account.|Conéctate a Internet para acceder a tu cuenta.
 authWait|Veuillez patienter…|Please wait…|Espera un momento…
+gateMember|Membre|Member|Miembro
+gateAdmin|Administration|Administration|Administración
+gateAdminP|Accès réservé à l’administrateur de Prisme.|Restricted to the Prisme administrator.|Acceso exclusivo para el administrador de Prisme.
+gateRestricted|Accès sur invitation|Invitation only|Solo por invitación
+gateWelcome|Bienvenue sur Prisme|Welcome to Prisme|Te damos la bienvenida a Prisme
+gateJoin|J’ai une invitation|I have an invitation|Tengo una invitación
+gateInvite|Code d’invitation|Invitation code|Código de invitación
+gateBadInvite|Ce code est invalide, expiré ou déjà utilisé.|This code is invalid, expired or already used.|El código no es válido, ha caducado o ya se usó.
+gateIssue|Générer une invitation|Create an invitation|Crear una invitación
+gateIssued|Transmettez ce code en privé à une seule personne. Il s’affiche une fois et permet une activation dans les 7 jours.|Share this code privately with one person. It appears once and allows one activation within 7 days.|Comparte el código en privado con una sola persona. Se muestra una vez y permite una activación en 7 días.
+gateManage|Gestion des accès|Access management|Gestión de accesos
+gateManageP|Chaque code active un seul compte. Vérifiez le règlement de votre côté avant de transmettre le code. Prisme ne traite aucun paiement.|Each code activates one account. Verify payment separately before sharing a code. Prisme does not process payments.|Cada código activa una cuenta. Verifica el pago por separado antes de enviar el código. Prisme no procesa pagos.
+gateOpen|Accéder à Prisme|Open Prisme|Abrir Prisme
+gateSuspend|Suspendre un accès|Suspend access|Suspender acceso
+gateSuspendP|Le membre devra utiliser une nouvelle invitation pour revenir. Une copie déjà affichée peut rester visible jusqu’à la fin de la session.|The member will need a new invitation to return. Content already displayed may stay visible until the session ends.|El miembro necesitará otra invitación para volver. El contenido abierto puede seguir visible hasta el final de la sesión.
+gateConfirm|Confirmer la suspension|Confirm suspension|Confirmar suspensión
+gateSuspended|L’accès du membre a été suspendu.|Member access suspended.|Acceso suspendido.
+gateMissing|Aucun membre avec ce pseudonyme.|No member has this username.|No existe ningún miembro con este seudónimo.
+gateRotate|Choisissez un nouveau mot de passe pour activer votre accès administrateur. Le mot de passe provisoire est à usage initial uniquement.|Choose a new password to activate administrator access. The temporary password is for initial use only.|Elige una contraseña nueva para activar el acceso de administrador. La contraseña provisional solo sirve para el primer acceso.
+gateDifferent|Choisissez un mot de passe différent du précédent.|Choose a different password from the previous one.|Elige una contraseña distinta de la anterior.
+gateActivate|Activer mon accès|Activate my access|Activar mi acceso
+gateInactive|Votre compte nécessite une invitation valide pour ouvrir le site. Vos favoris seront conservés.|Your account requires a valid invitation to enter. Your saved guides will be kept.|Tu cuenta necesita una invitación válida para acceder al sitio. Se conservarán tus favoritos.
+gateContinue|Continuer sur le site sécurisé|Continue to the secure site|Continuar al sitio seguro
+gateDanger|En danger immédiat, rejoignez un lieu sûr et contactez les secours locaux si vous le pouvez.|In immediate danger, move to safety and contact local emergency services if you can.|Si estás en peligro inmediato, busca un lugar seguro y contacta con los servicios de emergencia locales si puedes.

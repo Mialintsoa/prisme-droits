@@ -1,5 +1,6 @@
 import {createCipheriv, createDecipheriv, createHash, createHmac, hkdfSync, randomBytes,
   scrypt, timingSafeEqual} from 'node:crypto';
+import content from '../server/content.json' with {type:'json'};
 import {promisify} from 'node:util';
 import {get, put, del, BlobPreconditionFailedError} from '@vercel/blob';
 
@@ -78,8 +79,26 @@ function sessionFrom(req){
   return /^[a-f0-9]{64}$/.test(id)&&tokenPattern.test(token)&&tokenPattern.test(tab)
     ?{id,hash:digest(token+'.'+tab)}:null;
 }
-function publicProfile(account){
-  return {name:account.name,saved:account.saved,expires:account.session.expires};
+function publicProfile(account,includeContent=true){
+  const active=account.active===true&&!account.rotate;
+  return {name:account.name,saved:active?account.saved:[],expires:account.session.expires,
+    active,admin:account.admin===true,rotate:!!account.rotate,
+    content:active&&includeContent?content:undefined};
+}
+function adminSeed(){
+  // Only a salted verifier lives in the deployment settings. Initial access requires rotation.
+  const [salt,hash]=(process.env.PRISME_ADMIN_SEED||'').split('.');
+  if(!/^[a-f0-9]{32}$/.test(salt)||!/^[a-f0-9]{64}$/.test(hash))return null;
+  return {name:'admin',salt,hash,admin:true,active:true,rotate:true,saved:[]};
+}
+async function redeem(store,key,value){
+  if(typeof value!=='string'||!tokenPattern.test(value))return false;
+  const path='invites/'+digest(value)+'.bin';
+  const ticket=await store.read(path);
+  if(!ticket||unseal(path,ticket.bytes,key).until<=Date.now())return false;
+  // Only the request that successfully consumes this exact version may grant access.
+  await store.remove(path,ticket.etag);
+  return true;
 }
 
 // Only the official origin can make account requests. No credentials in URLs or logs.
@@ -98,9 +117,9 @@ export function createHandler(store=blobs,site=origin){
     let input;
     try{input=req.body;if(!input||typeof input!=='object'||Buffer.byteLength(JSON.stringify(input))>4096)throw Error()}
     catch{return fail(400,'invalid')}
-    const {action,name,password,code,guide,save}=input;
+    const {action,name,password,code,guide,save,invitation}=input;
     const auth=['login','register','recover'].includes(action);
-    if(!auth&&!['profile','logout','delete','bookmark','change'].includes(action))return fail(400,'invalid');
+    if(!auth&&!['profile','logout','delete','bookmark','change','issue','activate','suspend'].includes(action))return fail(400,'invalid');
     try{
       const key=keys();
       if(action!=='logout'&&!allowed(req,key.throttle,action))return fail(429,'slow');
@@ -110,12 +129,18 @@ export function createHandler(store=blobs,site=origin){
       if(action==='recover'&&(typeof code!=='string'||!tokenPattern.test(code)))return fail(401,'denied');
       const current=auth?null:sessionFrom(req);
       if(!auth&&!current)return fail(401,'expired');
-      const id=auth?createHmac('sha256',key.path).update(name.toLowerCase()).digest('hex'):current.id;
+      const userID=alias=>createHmac('sha256',key.path).update(alias.toLowerCase()).digest('hex');
+      const adminID=userID('admin:protected:v1'); // Outside the username alphabet.
+      const adminLogin=auth&&input.area==='admin';
+      if(adminLogin&&(name!=='admin'||action==='register'))return fail(401,'denied');
+      if(action==='register'&&name.toLowerCase()==='admin')return fail(409,'taken');
+      const id=auth?(adminLogin?adminID:userID(name)):current.id;
       const path='v1/'+id+'.bin';
       const file=await store.read(path);
       let account=file?unseal(path,file.bytes,key.encryption):null;
+      if(!file&&adminLogin&&action==='login')account=adminSeed();
       const write=()=>store.write(path,seal(path,account,key.encryption),file?.etag);
-      if(!auth&&(!account?.session||account.session.expires<=Date.now()||
+      if(!auth&&(!account?.session?.v2||account.session.expires<=Date.now()||
           !equal(current.hash,account.session.hash)))return fail(401,'expired');
 
       if(action==='profile')return send(200,publicProfile(account));
@@ -125,12 +150,37 @@ export function createHandler(store=blobs,site=origin){
         res.setHeader('Set-Cookie',cookie('',0));
         return send(200,{ok:true});
       }
+      if(action==='issue'||action==='suspend'){
+        if(id!==adminID||!account.admin||account.rotate||!account.active)return fail(403,'denied');
+        if(action==='issue'){
+          const invitation=random(),until=Date.now()+7*86400000;
+          const path='invites/'+digest(invitation)+'.bin';
+          await store.write(path,seal(path,{until},key.encryption));
+          return send(200,{invitation,until});
+        }
+        if(typeof name!=='string'||!namePattern.test(name))return fail(400,'badName');
+        const memberPath='v1/'+userID(name)+'.bin';
+        const memberFile=await store.read(memberPath);
+        if(!memberFile)return fail(404,'notFound');
+        const member=unseal(memberPath,memberFile.bytes,key.encryption);
+        member.active=false;
+        member.session=null;
+        await store.write(memberPath,seal(memberPath,member,key.encryption),memberFile.etag);
+        return send(200,{ok:true});
+      }
+      if(action==='activate'){
+        if(account.admin||account.active||!await redeem(store,key.encryption,invitation))return fail(403,'badInvite');
+        account.active=true;
+        await write();
+        return send(200,publicProfile(account));
+      }
       if(action==='bookmark'){
+        if(!account.active||account.rotate)return fail(403,'denied');
         if(!Number.isInteger(guide)||guide<0||guide>9||typeof save!=='boolean')return fail(400,'invalid');
         account.saved=account.saved.filter(n=>n!==guide);
         if(save)account.saved.push(guide);
         await write();
-        return send(200,publicProfile(account));
+        return send(200,publicProfile(account,false));
       }
       if(running>=4)return fail(429,'slow');
       const newPassword=action==='register'||action==='recover';
@@ -140,11 +190,12 @@ export function createHandler(store=blobs,site=origin){
       try{hash=await verifier(password,salt)}finally{running--}
       if(action==='register'){
         if(account)return fail(409,'taken');
-        account={name,saved:[]};
+        if(!await redeem(store,key.encryption,invitation))return fail(403,'badInvite');
+        account={name,saved:[],active:true};
       }else{
         if(!account)return fail(401,'denied');
         if(action==='recover'){
-          if(!equal(account.recovery,digest(code)))return fail(401,'denied');
+          if(!account.recovery||!equal(account.recovery,digest(code)))return fail(401,'denied');
         }else{
           const now=Date.now();
           if(account.blockedUntil>now)return fail(429,'slow');
@@ -157,12 +208,15 @@ export function createHandler(store=blobs,site=origin){
         }
       }
       if(action==='delete'){
+        if(id===adminID||account.admin)return fail(403,'denied');
         await store.remove(path,file.etag);
         res.setHeader('Set-Cookie',cookie('',0));
         return send(200,{ok:true});
       }
       let recovery;
       if(action==='change'){
+        if(input.newPassword===password)return fail(400,'different');
+        account.rotate=false;
         const newSalt=randomBytes(16).toString('hex');
         running++;
         try{hash=await verifier(input.newPassword,newSalt)}finally{running--}
@@ -174,7 +228,7 @@ export function createHandler(store=blobs,site=origin){
         Object.assign(account,{hash,recovery:digest(recovery)});
       }
       const token=random(),tab=random();
-      account.session={hash:digest(token+'.'+tab),expires:Date.now()+lifetime*1000};
+      account.session={v2:true,hash:digest(token+'.'+tab),expires:Date.now()+lifetime*1000};
       account.failed=0;account.blockedUntil=0;
       await write();
       res.setHeader('Set-Cookie',cookie(id+'.'+token));

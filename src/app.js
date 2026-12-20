@@ -32,16 +32,21 @@ const art={
 };
 const illustration=n=>'<span class="art-icon">'+svg(art[n],64,3.1)+'</span>';
 const aliases={US:'usa united states amerique',GB:'uk angleterre grande bretagne royaume uni ecosse pays de galles',CD:'republique democratique du congo kinshasa rdc',CG:'republique du congo',CA:'quebec montreal',FR:'paris hexagone france metropolitaine',NL:'hollande',AE:'dubai eau',ZA:'afrique du sud',CH:'suisse',CI:'cote ivoire cote divoire abidjan',CZ:'republique tcheque',CM:'cameroun yaounde douala',BE:'belgique bruxelles',MA:'maroc',SN:'senegal dakar',SZ:'swaziland',CV:'cap vert',MM:'birmanie'};
-const {regions,local,rules}=DB;
+let DB=null,regions={},local={},rules={},words={};
+function setDirectory(data){
+ DB=data;
+ ({regions,local,rules}=data||{regions:{},local:{},rules:{}});
+ words=directoryWords();
+}
 const panel=$('#panel'), body=$('#panelbody');
 const langNames={fr:'Français',en:'English',es:'Español'};
 const locales=Object.keys(langNames);
 const dNames=Object.fromEntries(locales.map(l=>[l,new Intl.DisplayNames([l],{type:'region'})]));
 const norm=s=>s.normalize('NFD').toLowerCase().replace(/[\u0300-\u036f]/g,'').replace(/[’'().,-]/g,' ').replace(/\s+/g,' ').trim();
-const words=Object.fromEntries(Object.keys(regions).map(c=>[c,norm(locales.map(l=>dNames[l].of(c)).join(' ')+' '+(aliases[c]||''))]));
+const directoryWords=()=>Object.fromEntries(Object.keys(regions).map(c=>[c,norm(locales.map(l=>dNames[l].of(c)).join(' ')+' '+(aliases[c]||''))]));
 let lang=locales.find(l=>navigator.language?.startsWith(l))||'fr', t, ui, ordered;
 let country='', trail=[], checked=new Set(), expanded=false, phrase=1, cardLang=lang, opener;
-let pendingInstall, busy=false, exited=false;
+let pendingInstall, exited=false;
 const pick=(key)=>ui[key]||key;
 const nameOf=c=>dNames[lang].of(c);
 const openButton=(id,label,style='textlink')=>`<button class="${style}" data-open="${id}">${label}</button>`;
@@ -64,6 +69,7 @@ function languages(selected=lang,card=false){
 }
 const brand=()=>`<a href="#top" class="brand" aria-label="Prisme, ${ui.home}"><img src="assets/prisme.svg" alt="">Prisme</a>`;
 function render(){
+ if(!DB){renderGate();return}
  t=DB.lang[lang];ui=t.ui;
  ordered=Object.keys(regions).sort((a,b)=>nameOf(a).localeCompare(nameOf(b),lang));
  document.title=ui.title;document.documentElement.lang=lang;
@@ -110,7 +116,7 @@ function menu(on){
  $('#mainnav').classList.toggle('show',on);$('#menu').setAttribute('aria-expanded',String(on));$('#menu').innerHTML=icon(on?'close':'menu');
 }
 function activeNav(){
- if(exited)return;
+ if(exited||!DB)return;
  const current=$('#guides').getBoundingClientRect().top>$('header').offsetHeight+30?'top':$('#texts').getBoundingClientRect().top>100?'guides':'';
  document.querySelectorAll('nav a').forEach(el=>{
  const active=el.hash==='#'+current;el.classList.toggle('active',active);
@@ -180,12 +186,13 @@ function view(key){
  case 'cards':return title(ui.cards)+'<p>'+ui.cardsP+'</p><div class="phrases">'+[1,2,3,4,5].map(i=>`<button data-phrase="${i}" aria-pressed="${i===phrase}">${ui['phrase'+i]}</button>`).join('')+
  '</div><div class="cardlanguage">'+languages(cardLang,true)+'</div><div id="message" lang="'+cardLang+'" aria-live="polite">'+DB.lang[cardLang].ui['phrase'+phrase]+'</div>';
  case 'offline':return title(ui.deviceTools)+note(ui.device,'warn')+(matchMedia('(display-mode: standalone)').matches?'<p>'+ui.installed+'</p>':section(ui.install,ui.installHow)+(pendingInstall?'<button class="btn primary" id="install">'+ui.install+'</button>':''))+
- section(ui.offline,ui.offlineP)+'<div id="offline-control" aria-live="polite"></div>'+small(ui.date);
+ section(ui.offline,ui.offlineP)+small(ui.date);
  case 'about':return title(ui.about)+'<p>'+ui.aboutP+'</p>'+note(ui.date)+section(ui.laws,ui.aboutLaw)+refs(['ilga','hdt','sogi','treaty','africa','europe','job'])+section(ui.support,ui.aboutHelp)+refs(['gov','eu112','help','children'])+'<h3>'+ui.medical+'</h3>'+refs(['post','contracept','nhs'])+small('© Crown copyright · '+url('Open Government Licence v3.0','https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/')+'.')+openButton('privacy',ui.privacy);
  case 'privacy':return title(ui.privacy)+'<p>'+ui.privacyP+'</p>'+section(ui.account,ui.accountPrivacy)+'<p>'+ui.sessionPrivacy+'</p>'+section(ui.exit,t.faq[3][1])+section(ui.shared,ui.sharedP)+section(ui.third,ui.thirdP)+next('offline',ui.offline,'screenIcon')+next('guide6',t.guides[6][0],'lock');
  }
 }
 function draw(restore=false){
+ if(!DB){renderGate();return}
  const current=trail.at(-1);
  $('.panelbar').innerHTML=(trail.length>1?`<button id="back" aria-label="${ui.back}">${icon('left')}<span>${ui.back}</span></button>`:'')+languages()+leaveBtn()+`<button class="iconbtn" aria-label="${ui.close}" id="close">${icon('close')}</button>`;
  body.innerHTML=(navigator.onLine===false?note(ui.disconnected,'warn'):'')+view(current.key);
@@ -195,7 +202,7 @@ function draw(restore=false){
   field.oninput=()=>{current.filter=field.value;updateChoices(field.value)};
   field.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing)$('#results button')?.click()};
  }
- if($('#offline-control'))offlineUI();
+
  body.scrollTop=restore?(current.scroll||0):0;
  const focusSearch=$('#search')&&innerWidth>760&&!['urgent','help'].includes(current.key);
  (focusSearch?$('#search'):$('#panelTitle')).focus({preventScroll:true});
@@ -234,9 +241,10 @@ document.addEventListener('change',e=>{
 document.addEventListener('click',async e=>{
  if(exited)return;
  const el=e.target.closest('button,a');
- if(!e.target.closest('#menu')&&$('#mainnav').classList.contains('show'))menu(false);
+ if(!e.target.closest('#menu')&&$('#mainnav')?.classList.contains('show'))menu(false);
  if(!el)return;
  if(el.hasAttribute('data-exit'))return leave();
+ if(!DB)return;
  if(el.id==='menu')return menu(!$('#mainnav').classList.contains('show'));
  if(el.matches('a[href^="#"]')){
   e.preventDefault();const target=$(el.hash);target.scrollIntoView();target.focus({preventScroll:true});return;
@@ -266,7 +274,7 @@ document.addEventListener('click',async e=>{
   phrase=Number(el.dataset.phrase);document.querySelectorAll('[data-phrase]').forEach(b=>b.setAttribute('aria-pressed',String(b===el)));
   syncMessage();$('#message').scrollIntoView({block:'nearest'});
  }
- if(el.id==='offline-toggle')toggleOffline(el.dataset.mode);
+
  if(el.id==='install'&&pendingInstall){const prompt=pendingInstall;pendingInstall=null;el.hidden=true;await prompt.prompt()}
 });
 panel.addEventListener('click',e=>{
@@ -275,54 +283,14 @@ panel.addEventListener('click',e=>{
  if(e.clientY<r.top||e.clientY>r.bottom||e.clientX<r.left||e.clientX>r.right)panel.close();
 });
 panel.addEventListener('close',()=>{
- if(exited||panel.open)return;
+ if(exited||panel.open||!DB)return;
  resetAccountView();body.replaceChildren();trail=[];
  (opener?.offsetWidth?opener:$('#menu').offsetWidth?$('#menu'):$('header select')).focus({preventScroll:true});
 });
 document.addEventListener('keydown',e=>{if(!exited&&e.key==='Escape'){e.preventDefault();leave()}},true);
 window.addEventListener('scroll',activeNav,{passive:true});
-window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();pendingInstall=e;if(!exited&&$('#offline-control'))draw(true)});
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();pendingInstall=e;if(!exited&&DB&&trail.at(-1)?.key==='offline')draw(true)});
 window.addEventListener('appinstalled',()=>{pendingInstall=null;if(!exited)$('#install')?.remove()});
-const ourWorker='/sw.js';
-const ours=r=>[r.active,r.waiting,r.installing].some(w=>w&&new URL(w.scriptURL).pathname===ourWorker);
-async function offlineUI(status=''){
- const el=$('#offline-control');if(!el)return;
- try{
-  if(busy){el.textContent=ui.wait;return}
-  const reg=await navigator.serviceWorker.getRegistration('./');
-  if(reg&&!ours(reg))throw Error();
-  const exists=reg||(await caches.keys()).some(k=>k.startsWith('prisme-'));
-  el.innerHTML=(status?small(status):exists?small(ui.ready):'')+`<button class="btn primary" data-mode="${exists?'off':'on'}" id="offline-toggle">${exists?ui.remove:ui.save}</button>`;
- }catch{el.textContent=ui.unavailable}
-}
-async function toggleOffline(mode){
- if(busy)return;busy=true;offlineUI();let msg;
- try{
-  if(mode==='off'){
-   const reg=await navigator.serviceWorker.getRegistration('./');
-   if(reg&&ours(reg))await reg.unregister();
-   for(const key of await caches.keys())if(key.startsWith('prisme-'))await caches.delete(key);
-   msg=ui.removed;
-  }else{
-   const reg=await navigator.serviceWorker.register(ourWorker,{scope:'./',updateViaCache:'none'});
-   const sw=reg.installing||reg.waiting||reg.active;
-   await new Promise((resolve,reject)=>{
-    if(!sw)return reject();
-    const timer=setTimeout(reject,30000);
-    function check(){
-     if(sw.state==='activated'||sw.state==='redundant'){
-      clearTimeout(timer);sw.removeEventListener('statechange',check);
-      if(sw.state==='activated')resolve();else reject();
-     }
-    }
-    sw.addEventListener('statechange',check);check();
-   });
-   msg=ui.ready;
-  }
- }catch{msg=ui.failed}
- finally{busy=false;if(!exited)offlineUI(msg)}
-}
 icons.chatIcon='<path d="M5 18H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H10l-5 4v-4ZM7 8h10M7 13h6"/>';
 icons.screenIcon='<rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M11 18h2"/>';
-render();
 startAccount();

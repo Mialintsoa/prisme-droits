@@ -5,3 +5,5 @@ __pycache__/
 .vercel/
 node_modules/
 test-results/
+server/content.json
+public/revision.json

@@ -1,11 +1,14 @@
 // Local integration fixture only. The store is empty on each start and never touches Vercel.
 import {createServer} from 'node:http';
-import {randomBytes,randomUUID} from 'node:crypto';
+import {randomBytes,randomUUID,scryptSync} from 'node:crypto';
 import {readFile} from 'node:fs/promises';
 import {extname} from 'node:path';
 import {createHandler} from '../api/account.mjs';
 
 process.env.PRISME_KEY=randomBytes(32).toString('hex');
+const seed=randomBytes(16);
+const temp=process.env.TEST_ADMIN||randomUUID();
+process.env.PRISME_ADMIN_SEED=seed.toString('hex')+'.'+scryptSync(temp,seed,32,{N:131072,r:8,p:1,maxmem:160*1024*1024}).toString('hex');
 const records=new Map();
 const store={
  async read(path){return records.get(path)},

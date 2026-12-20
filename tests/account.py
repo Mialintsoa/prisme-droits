@@ -3,7 +3,7 @@ import os, secrets, shutil, subprocess, sys
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
-def check(url):
+def check(url,owner_temp):
     name='check_'+secrets.token_hex(8)
     password, second, third=[secrets.token_urlsafe(23) for _ in range(3)]
     with sync_playwright() as pw:
@@ -29,7 +29,8 @@ def check(url):
         def signin(pw):
             page.fill('#username',name)
             page.fill('#password',pw)
-            submit('#signout')
+            submit('.rightbar .connected')
+            go('.rightbar .account-btn')
         def newpass(pw):
             page.fill('#password',pw)
             page.fill('#confirm',pw)
@@ -39,15 +40,26 @@ def check(url):
             go('[data-mode-auth=profile]')
             return code
         page.goto(url,wait_until='networkidle')
-        go('.rightbar .account-btn')
+        assert not page.locator('.card').count()
         if d:=os.getenv('TEST_SHOTS'):page.screenshot(path=f'{d}/login.png')
         for lang in ['en','es','fr']:
-            page.select_option('.panelbar select',lang)
+            page.select_option('header select',lang)
             for width in [320,390,620,1091,1180,1251,1400]:
                 page.set_viewport_size({'width':width,'height':800})
                 fit()
         page.set_viewport_size({'width':390,'height':844})
+        go('[data-area=admin]')
+        page.fill('#password',owner_temp)
+        submit('#current')
+        page.fill('#current',owner_temp)
+        newpass(secrets.token_urlsafe(24))
+        go('#issue')
+        page.wait_for_selector('#invitation-key')
+        invitation=page.inner_text('#invitation-key')
+        with page.expect_response('**/api/account'):go('#signout')
+        go('[data-area=member]')
         go('[data-mode-auth=register]')
+        page.fill('#invitation',invitation)
         if d:=os.getenv('TEST_SHOTS'):page.screenshot(path=f'{d}/register.png')
         go('[data-reveal=password]')
         assert page.get_attribute('#password','type')=='text'
@@ -85,7 +97,6 @@ def check(url):
         ctx.set_offline(False)
         page.reload(wait_until='networkidle')
         assert not page.locator('.connected').count()
-        go('.rightbar .account-btn')
         go('[data-mode-auth=recover]')
         page.fill('#username',name)
         page.fill('#recovery',code2)
@@ -93,18 +104,15 @@ def check(url):
         go('[data-mode-auth=delete]')
         page.fill('#password',third)
         submit('#username')
-        assert 'supprimé' in page.inner_text('dialog')
+        assert 'supprimé' in page.inner_text('.gate')
         assert not page.evaluate('sessionStorage.length+localStorage.length')
         assert not errors,errors
         print('Sign-up, bookmarks, change, sign-out, login, offline quick exit, recovery and deletion OK.')
         browser.close()
 
 if __name__=='__main__':
-    if len(sys.argv)>1:
-        assert sys.argv[1]=='https://prisme-droits.vercel.app/'
-        check(sys.argv[1])
-    else:
-        root=Path(__file__).resolve().parents[1]
-        with subprocess.Popen(['node','tests/loopback.mjs'],cwd=root,stdout=subprocess.PIPE,text=True) as proc:
-            try: check(proc.stdout.readline().strip()+'/')
-            finally: proc.terminate()
+    root=Path(__file__).resolve().parents[1]
+    temp=secrets.token_urlsafe(24)
+    with subprocess.Popen(['node','tests/loopback.mjs'],cwd=root,env={**os.environ,'TEST_ADMIN':temp},stdout=subprocess.PIPE,text=True) as proc:
+        try: check(proc.stdout.readline().strip()+'/',temp)
+        finally: proc.terminate()
