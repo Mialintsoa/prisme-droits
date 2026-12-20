@@ -1,0 +1,133 @@
+# key|fr|en|es
+title|Prisme — Droits et protection LGBT+|Prisme — LGBT+ rights and safety|Prisme — Derechos y protección LGBT+
+skip|Aller au contenu|Skip to content|Saltar al contenido
+home|Accueil|Home|Inicio
+rights|Droits par pays|Rights by country|Derechos por país
+guides|Guides pratiques|Practical guides|Guías prácticas
+help|Trouver de l’aide|Find support|Buscar ayuda
+exit|Sortie rapide|Quick exit|Salida rápida
+escape|Échap|Esc|Esc
+language|Langue|Language|Idioma
+menu|Menu principal|Main menu|Menú principal
+headline|Vos droits,|Your rights,|Tus derechos,
+accent|votre sécurité.|your safety.|tu seguridad.
+intro|Découvrez les droits des personnes LGBT+ et trouvez de l’aide face aux violences et aux discriminations, où que vous soyez.|Know your rights as an LGBT+ person and find support if you face violence or discrimination, wherever you are.|Conoce los derechos de las personas LGBT+ y encuentra ayuda ante la violencia y la discriminación, estés donde estés.
+alt|Quatre personnes réunies devant un drapeau arc-en-ciel.|Four people standing together in front of a rainbow flag.|Cuatro personas juntas frente a una bandera arcoíris.
+mine|Mes droits par pays|Rights by country|Derechos por país
+urgent|Aide urgente|Urgent help|Ayuda urgente
+noAccount|Sans inscription|No sign-up|Sin registro
+noGeo|Sans géolocalisation|No location tracking|Sin geolocalización
+situation|Quelle est votre situation ?|What’s happening?|¿Qué está pasando?
+all|Tous les guides|All guides|Todas las guías
+less|Réduire la liste|Show fewer|Ver menos
+choose|Choisir un pays|Choose a country|Elegir un país
+laws|Les textes qui défendent vos droits|The laws behind your rights|Los textos que protegen tus derechos
+lawP|Ces textes expliquent vos droits à la sécurité, à la vie privée et à l’égalité. Leur application dépend du pays.|These texts explain your rights to safety, privacy and equality. How they apply depends on the country.|Estos textos explican tus derechos a la seguridad, la privacidad y la igualdad. Su aplicación varía según el país.
+faq|Questions fréquentes|Common questions|Preguntas frecuentes
+privacy|Confidentialité|Privacy|Privacidad
+about|À propos et sources|About and sources|Acerca de Prisme y fuentes
+disclaimer|Prisme ne remplace pas un avis juridique ou médical personnalisé et ne contacte pas les secours.|Prisme cannot replace personal legal or medical advice and does not contact emergency services.|Prisme no sustituye el asesoramiento médico o jurídico individual ni contacta con emergencias.
+back|Retour|Back|Volver
+close|Fermer|Close|Cerrar
+more|Pour aller plus loin|Further resources|Más recursos
+change|Changer|Change|Cambiar
+changeTitle|Changer de pays|Change country|Cambiar de país
+countryIntro|Où les faits ont-ils eu lieu ? Consultez les lois applicables et les recours possibles.|Where did it happen? Check the local laws and your options.|¿Dónde ocurrieron los hechos? Consulta la legislación local y tus opciones.
+countryHelp|Trouvez un service d’écoute ou d’accompagnement dans votre pays.|Find a helpline or support service in your country.|Encuentra una línea de ayuda o un servicio de apoyo en tu país.
+search|Rechercher un pays ou territoire|Search countries or territories|Buscar un país o territorio
+clear|Effacer|Clear|Borrar
+empty|Aucun résultat. Essayez un autre nom ou un code pays à deux lettres.|No match. Try a different name or a two-letter country code.|Sin resultados. Prueba otro nombre o un código de país de dos letras.
+countryInfo|Vous pouvez changer de pays à tout moment. La sélection disparaît au rechargement.|Change country at any time. Reloading clears the selection.|Puedes cambiar de país cuando quieras. La selección se borra al recargar.
+myRights|Vos droits|Your rights|Tus derechos
+alert|Précaution avant un signalement|Before you report|Antes de denunciar
+ban|Certaines relations sexuelles consenties entre personnes de même sexe peuvent être pénalisées.|Some consensual same-sex relations may be criminalised.|Algunas relaciones sexuales consentidas entre personas del mismo sexo pueden ser delito.
+banMen|Certaines relations sexuelles consenties entre hommes peuvent être pénalisées.|Some consensual sexual relations between men may be criminalised.|Algunas relaciones sexuales consentidas entre hombres pueden ser delito.
+lawRef|Référence juridique|Legal reference|Referencia jurídica
+risk|Si révéler votre identité ou contacter la police vous expose, cherchez d’abord un lieu sûr, des soins et un avis confidentiel auprès d’une association ou d’un juriste de confiance.|If disclosing your identity or contacting police could put you at risk, first seek safety, medical care and confidential advice from a trusted organisation or lawyer.|Si revelar tu identidad o acudir a la policía te pone en riesgo, busca primero un lugar seguro, atención médica y asesoría confidencial de una organización o profesional de confianza.
+riskSource|Human Dignity Trust • Loi et risques (anglais)|Human Dignity Trust • Laws and risks|Human Dignity Trust • Leyes y riesgos (inglés)
+local|Législation locale|Local law|Legislación local
+localP|Consultez les lois recensées par ILGA World sur la discrimination, les crimes de haine et les autres protections. Un juriste local peut vérifier leur application.|See ILGA World’s record of laws on discrimination, hate crime and other protections. A local legal adviser can check how they apply.|Consulta las leyes sobre discriminación, delitos de odio y otras protecciones recopiladas por ILGA World. Un profesional local puede verificar su aplicación.
+ilga|Consulter ILGA World (anglais)|View ILGA World|Consultar ILGA World (inglés)
+intl|Protections internationales|International protections|Protecciones internacionales
+party|Cet État est partie au Pacte international relatif aux droits civils et politiques. Ses engagements peuvent faire l’objet de réserves.|This state is a party to the International Covenant on Civil and Political Rights. Reservations may apply.|Este Estado es parte del Pacto Internacional de Derechos Civiles y Políticos. Pueden existir reservas.
+partial|Cette sélection ne couvre pas toutes les lois. Vérifiez les délais, les risques et la mise en œuvre avec un juriste local.|This selection is not exhaustive. Check deadlines, risks and enforcement with a local legal adviser.|La selección es parcial. Consulta los plazos, los riesgos y la aplicación con un profesional local.
+support|Écoute et accompagnement|Helplines and support|Escucha y acompañamiento
+supportP|Ces lignes ont leurs propres horaires. En cas de danger immédiat, contactez les secours locaux si cela est sûr.|Opening hours vary. If in immediate danger, contact local emergency services if safe.|Los horarios varían. Si hay peligro inmediato, contacta con emergencias si es seguro hacerlo.
+other|Autres soutiens|Further support|Otros apoyos
+ask|Demandez qui aura accès à vos informations avant de donner votre nom ou votre adresse.|Ask who will see your details before giving your name or address.|Pregunta quién verá tus datos antes de dar tu nombre o dirección.
+helplines|Lignes d’écoute|Helplines|Líneas de ayuda
+danger|En danger maintenant ?|In danger now?|¿Estás en peligro ahora?
+dangerP|Rejoignez un lieu sûr. Si possible, restez avec une personne de confiance et appelez les secours si cela ne vous expose pas davantage.|Move to a safe place. If possible, stay with someone you trust and call emergency services if it won’t put you at greater risk.|Busca un lugar seguro. Si puedes, quédate con alguien de confianza y llama a emergencias si no aumenta el peligro.
+where|Où êtes-vous actuellement ?|Where are you now?|¿Dónde estás ahora?
+confirm|Vérifiez que vous êtes bien dans le pays affiché avant d’appeler.|Check that you are in the country shown before calling.|Comprueba que estás en el país indicado antes de llamar.
+here|Secours sur place|Local emergency services|Emergencias locales
+noNumber|Aucun numéro d’urgence vérifié pour ce territoire. Si possible, demandez de l’aide dans un hôpital, une pharmacie ou un autre lieu sûr.|No verified emergency number for this area. If possible, seek help at a hospital, pharmacy or another safe place.|No hay un número de emergencias verificado para este lugar. Si puedes, pide ayuda en un hospital, una farmacia u otro lugar seguro.
+sms|Si vous ne pouvez pas parler en France, envoyez votre adresse précise et l’urgence par SMS au|In France, if you can’t speak, text your exact address and emergency to|En Francia, si no puedes hablar, envía tu dirección exacta y el tipo de emergencia por SMS al
+limited|Couverture parfois limitée. Sans réponse, cherchez de l’aide sur place.|Coverage may be limited. If no one answers, seek help nearby.|La cobertura puede ser limitada. Si no contestan, busca ayuda cercana.
+eun|Dans l’Union européenne, appelez gratuitement le|Across the European Union, call free of charge on|En la Unión Europea, llama gratis al
+gov|GOV.UK • Numéros locaux (anglais)|GOV.UK • Local emergency numbers|GOV.UK • Números locales (inglés)
+after|Après une agression sexuelle|After sexual assault|Tras una agresión sexual
+trace|Prisme n’envoie aucune alerte. Les appels et SMS peuvent laisser des traces.|Prisme sends no alerts. Calls and messages may leave traces.|Prisme no envía alertas. Las llamadas y los mensajes pueden dejar rastro.
+aboutP|Prisme est un guide trilingue pour les personnes LGBT+ et leurs proches. Nous ne recueillons pas de signalements.|Prisme is a trilingual guide for LGBT+ people and their loved ones. We do not collect reports.|Prisme es una guía trilingüe para personas LGBT+ y sus seres queridos. No recogemos denuncias.
+date|Répertoire établi en décembre 2026. Les règles et les services peuvent changer. Consultez les sources d’origine et un organisme local fiable.|Directory compiled in December 2026. Laws and services can change. Check the original sources and a trusted local organisation.|Directorio elaborado en diciembre de 2026. Las leyes y los servicios pueden cambiar. Consulta las fuentes originales y una organización local de confianza.
+aboutLaw|Le répertoire couvre 240 pays et territoires, avec des résumés nationaux pour 32 d’entre eux. L’absence d’avertissement ne garantit pas la sécurité. Certaines sources sont dans leur langue d’origine.|The directory covers 240 countries and territories, with national summaries for 32. Absence of a warning does not guarantee safety. Some sources are in their original language.|El directorio abarca 240 países y territorios, con resúmenes nacionales para 32. La ausencia de advertencias no garantiza seguridad. Algunas fuentes están en su idioma original.
+medical|Santé|Health|Salud
+aboutHelp|Les numéros locaux proviennent des fiches « Getting help » de GOV.UK et des services officiels cités. Composez les numéros courts sur place. Les langues disponibles varient.|Local numbers come from GOV.UK’s “Getting help” pages and the listed authorities. Short codes are for local calls. Languages vary.|Los números locales proceden de las páginas «Getting help» de GOV.UK y de los servicios oficiales citados. Los números cortos son de uso local. Los idiomas varían.
+privacyP|Le pays, les recherches et le plan de sécurité restent en mémoire dans cet onglet. Rechargez la page ou utilisez la sortie rapide pour les réinitialiser. Prisme ne demande ni position GPS ni témoignage.|Your country, searches and safety plan stay in this tab’s memory. Reload or use quick exit to clear them. Prisme does not ask for GPS access or your story.|El país, las búsquedas y el plan de seguridad quedan en la memoria de esta pestaña. Recarga o usa la salida rápida para borrarlos. Prisme no solicita ubicación GPS ni testimonios.
+shared|Appareil partagé|Shared device|Dispositivo compartido
+sharedP|Privilégiez un appareil sûr. Les appels, messages, téléchargements et onglets synchronisés peuvent laisser des traces. Supprimer un historique peut alerter une personne qui vous surveille.|Use a safe device if possible. Calls, messages, downloads and synced tabs can leave traces. Clearing history can alert someone monitoring you.|Si puedes, usa un dispositivo seguro. Las llamadas, mensajes, descargas y pestañas sincronizadas dejan huellas. Borrar el historial puede alertar a quien te vigila.
+third|Services externes|External services|Servicios externos
+thirdP|L’hébergeur peut traiter des données techniques de connexion. Les liens externes ouvrent d’autres services dans cet onglet. Leurs règles de confidentialité s’appliquent.|The host may process technical connection data. External links open other services in this tab. Their privacy policies apply.|El proveedor de alojamiento puede tratar datos técnicos de conexión. Los enlaces externos abren otros servicios en esta pestaña y se aplican sus políticas de privacidad.
+tools|Outils de sécurité|Safety tools|Herramientas de seguridad
+plan|Mon plan de sécurité|My safety plan|Mi plan de seguridad
+planP|Cochez ce qui est possible sans vous exposer. En danger immédiat, cherchez des secours sans attendre de finir la liste.|Check only what is safe for you. If in danger, get help now. You do not need to finish the list.|Marca solo lo que sea seguro. Si hay peligro, pide ayuda sin esperar a completar la lista.
+step1|Je connais un lieu sûr et un chemin pour y aller.|I know a safe place and how to get there.|Conozco un lugar seguro y cómo llegar.
+step2|J’ai choisi une personne de confiance et un moyen sûr de la joindre.|I have chosen a trusted person and a safe way to contact them.|Elegí a alguien de confianza y una forma segura de contactarle.
+step3|Nous avons convenu d’un mot de code et d’une heure de contact.|We agreed on a code word and a time to check in.|Acordamos una palabra clave y una hora de contacto.
+step4|J’ai repéré les secours et les soins accessibles dans ma région.|I know where to get emergency help and care in my area.|Sé dónde encontrar ayuda urgente y atención médica en mi zona.
+step5|Si possible, j’ai prévu médicaments, clés, papiers et moyen de transport.|If safe, I have planned for medicines, keys, ID and transport.|Si es seguro, tengo previstos medicamentos, llaves, documentos y transporte.
+step6|J’ai vérifié si mon téléphone et ma position sont partagés, sans me mettre en danger.|I have safely checked who can access my phone or location.|Comprobé sin riesgo quién tiene acceso a mi teléfono o ubicación.
+reset|Réinitialiser le plan|Reset my plan|Reiniciar el plan
+cards|Carte pour demander de l’aide|Help request card|Tarjeta para pedir ayuda
+cardsP|Choisissez une phrase et la langue de la personne à qui vous voulez la montrer. Rien n’est envoyé.|Choose a phrase and the reader’s language. Show them the screen. Nothing is sent.|Elige una frase y el idioma de la persona a la que quieres mostrar la pantalla. No se envía nada.
+phrase1|Je ne suis pas en sécurité. Pouvez-vous rester avec moi et m’aider à trouver un endroit sûr ?|I am not safe. Can you stay with me and help me find a safe place?|Estoy en peligro. ¿Puede quedarse conmigo y ayudarme a encontrar un lugar seguro?
+phrase2|J’ai besoin de soins médicaux urgents. Aidez-moi à rejoindre un service de soins.|I need urgent medical care. Please help me reach a medical service.|Necesito atención médica urgente. Ayúdeme a llegar a un centro médico.
+phrase3|J’ai subi une agression sexuelle. J’ai besoin de soins et d’un endroit confidentiel pour parler.|I have been sexually assaulted. I need medical care and a private place to talk.|He sufrido una agresión sexual. Necesito atención médica y un lugar privado para hablar.
+phrase4|Je voudrais parler sans la personne qui m’accompagne. J’ai besoin d’un interprète indépendant.|I need to speak without the person accompanying me. I need an independent interpreter.|Necesito hablar sin la persona que me acompaña. Necesito un intérprete independiente.
+phrase5|Avant de donner mon nom, je veux savoir ce qui restera confidentiel et ce qui doit être signalé.|Before giving my name, I need to know what stays confidential and what must be reported.|Antes de dar mi nombre, necesito saber qué será confidencial y qué se debe comunicar.
+phrase|Phrase|Phrase|Frase
+install|Installer Prisme|Install Prisme|Instalar Prisme
+offline|Mode hors ligne|Offline mode|Modo sin conexión
+offlineP|Enregistrez tous les guides, lois et numéros sur cet appareil. Cette copie est facultative et visible dans les réglages du navigateur. Les liens externes nécessitent une connexion.|Save all guides, laws and numbers on this device. This optional copy is visible in browser settings. External links need internet access.|Guarda todas las guías, leyes y números en este dispositivo. Esta copia opcional aparece en los ajustes del navegador. Los enlaces externos requieren internet.
+device|Utilisez cette option uniquement sur un appareil sûr. L’icône reste visible après une sortie rapide. Pour la retirer, désinstallez l’application depuis votre appareil.|Use only on a safe device. The icon stays visible after quick exit. To remove it, uninstall the app on your device.|Usa esta opción solo en un dispositivo seguro. El icono seguirá visible tras la salida rápida. Para quitarlo, desinstala la aplicación.
+installHow|Sur iPhone ou iPad, dans Safari, touchez Partager puis Sur l’écran d’accueil. Sur Android ou ordinateur, ouvrez le menu du navigateur et choisissez Installer l’application si cette option existe. Activez ensuite la copie hors ligne dans l’application installée.|On iPhone or iPad, in Safari choose Share, then Add to Home Screen. On Android or desktop, open the browser menu and choose Install app if offered. Then enable offline access inside the installed app.|En iPhone o iPad, en Safari elige Compartir y Añadir a pantalla de inicio. En Android u ordenador, abre el menú del navegador y elige Instalar aplicación si aparece. Activa la copia sin conexión dentro de la aplicación instalada.
+installed|Prisme est installé sur cet appareil.|Prisme is installed on this device.|Prisme está instalado en este dispositivo.
+save|Activer le mode hors ligne|Enable offline mode|Activar modo sin conexión
+remove|Supprimer la copie hors ligne|Remove offline copy|Eliminar copia sin conexión
+ready|Copie hors ligne disponible|Offline copy available|Copia sin conexión disponible
+wait|Mise à jour en cours…|Updating…|Actualizando…
+removed|Copie hors ligne supprimée.|Offline copy removed.|Copia sin conexión eliminada.
+failed|Opération impossible. Vérifiez la connexion et les autorisations du navigateur.|Unable to complete. Check your connection and browser permissions.|No se pudo completar. Revisa la conexión y los permisos del navegador.
+unavailable|Ce navigateur ne permet pas la copie hors ligne.|Offline saving is unavailable in this browser.|Este navegador no permite guardar sin conexión.
+disconnected|Hors ligne. Les liens externes nécessitent une connexion.|Offline. External links require a connection.|Sin conexión. Los enlaces externos requieren internet.
+deviceTools|Installation et accès hors ligne|Install and use offline|Instalación y acceso sin conexión
+searchGuide|Rechercher un guide|Search guides|Buscar una guía
+noGuide|Aucun guide trouvé. Essayez un autre mot.|No matching guides. Try another word.|No se encontraron guías. Prueba otra palabra.
+victim|Aide aux victimes|Victim support|Ayuda a víctimas
+child|Enfance en danger|Children at risk|Menores en peligro
+rainn|RAINN • Violences sexuelles|RAINN • Sexual violence|RAINN • Violencia sexual
+amb|Ambulance|Ambulance|Ambulancia
+pol|Police|Police|Policía
+ems|Urgences|Emergency|Emergencias
+both|Ambulance et police|Ambulance and police|Ambulancia y policía
+samu|SAMU|Emergency medical service|Urgencias médicas
+mobile|Urgences (mobile)|Emergency (mobile)|Emergencias (móvil)
+land|Urgences (fixe)|Emergency (landline)|Emergencias (fijo)
+pamb|Police et ambulance|Police and ambulance|Policía y ambulancia
+afire|Ambulance et incendie|Ambulance and fire|Ambulancia y bomberos
+sim|Urgences (SIM locale)|Emergency (local SIM)|Emergencias (SIM local)
+roam|Urgences (SIM étrangère)|Emergency (foreign SIM)|Emergencias (SIM extranjera)
+fire|Pompiers|Fire service|Bomberos
+amob|Ambulance (mobile)|Ambulance (mobile)|Ambulancia (móvil)
+pmob|Police (mobile)|Police (mobile)|Policía (móvil)
+town|Police en ville|Urban police|Policía urbana

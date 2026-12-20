@@ -1,0 +1,24 @@
+{
+  "en": {
+    "pact": "https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights",
+    "sogi": "https://www.ohchr.org/en/sexual-orientation-and-gender-identity",
+    "eu112": "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/index_en.htm",
+    "contracept": "https://www.who.int/en/news-room/fact-sheets/detail/emergency-contraception",
+    "help": "https://findahelpline.com",
+    "stop": "https://stopncii.org/",
+    "declaration": "https://www.ohchr.org/en/human-rights/universal-declaration/translations/english",
+    "treaty": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=IV-4&chapter=4&clang=_en",
+    "take": "https://takeitdown.ncmec.org/"
+  },
+  "es": {
+    "pact": "https://www.ohchr.org/es/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights",
+    "sogi": "https://www.ohchr.org/es/sexual-orientation-and-gender-identity",
+    "eu112": "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/index_es.htm",
+    "contracept": "https://www.who.int/es/news-room/fact-sheets/detail/emergency-contraception",
+    "take": "https://takeitdown.ncmec.org/es/",
+    "help": "https://findahelpline.com/es-ES",
+    "stop": "https://stopncii.org/?lang=es-mx",
+    "declaration": "https://www.ohchr.org/es/human-rights/universal-declaration/translations/spanish",
+    "treaty": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=IV-4&chapter=4&clang=_en"
+  }
+}

@@ -1,0 +1,2218 @@
+{
+  "AD": {
+    "ilga": "andorra",
+    "uk": "andorra",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "116",
+      "Police": "110"
+    }
+  },
+  "AE": {
+    "ilga": "united-arab-emirates",
+    "uk": "united-arab-emirates",
+    "hdt": "united-arab-emirates",
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "998",
+      "Police": "999"
+    }
+  },
+  "AF": {
+    "ilga": "afghanistan",
+    "uk": "afghanistan",
+    "hdt": "afghanistan",
+    "un": true,
+    "numbers": {
+      "Urgences": "119"
+    }
+  },
+  "AG": {
+    "ilga": "antigua-and-barbuda",
+    "uk": "antigua-and-barbuda",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "999"
+    }
+  },
+  "AI": {
+    "ilga": "anguilla-uk",
+    "uk": "anguilla",
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "AL": {
+    "ilga": "albania",
+    "uk": "albania",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "127",
+      "Police": "112"
+    }
+  },
+  "AM": {
+    "ilga": "armenia",
+    "uk": "armenia",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "AO": {
+    "ilga": "angola",
+    "uk": "angola",
+    "un": true,
+    "af": true,
+    "numbers": {
+      "Ambulance": "112",
+      "Police": "110"
+    }
+  },
+  "AR": {
+    "ilga": "argentina",
+    "uk": "argentina",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "107",
+      "Police": "911"
+    }
+  },
+  "AS": {
+    "ilga": "american-samoa-usa",
+    "helpline": true
+  },
+  "AT": {
+    "ilga": "austria",
+    "uk": "austria",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "AU": {
+    "ilga": "australia",
+    "uk": "australia",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "000"
+    }
+  },
+  "AW": {
+    "ilga": "aruba-netherlands",
+    "uk": "aruba",
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "911",
+      "Police": "100"
+    }
+  },
+  "AZ": {
+    "ilga": "azerbaijan",
+    "uk": "azerbaijan",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "103",
+      "Police": "102"
+    }
+  },
+  "BA": {
+    "ilga": "bosnia-and-herzegovina",
+    "uk": "bosnia-and-herzegovina",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "124",
+      "Police": "122"
+    }
+  },
+  "BB": {
+    "ilga": "barbados",
+    "uk": "barbados",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "511",
+      "Police": "211"
+    }
+  },
+  "BD": {
+    "ilga": "bangladesh",
+    "uk": "bangladesh",
+    "hdt": "bangladesh",
+    "un": true,
+    "helpline": true,
+    "men": true,
+    "article": "377",
+    "numbers": {
+      "Urgences": "999"
+    }
+  },
+  "BE": {
+    "ilga": "belgium",
+    "uk": "belgium",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "BF": {
+    "ilga": "burkina-faso",
+    "uk": "burkina-faso",
+    "hdt": "burkina-faso",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "article": "210-3",
+    "numbers": {
+      "Ambulance": "18",
+      "Police": "17"
+    },
+    "limited": true
+  },
+  "BG": {
+    "ilga": "bulgaria",
+    "uk": "bulgaria",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "BH": {
+    "ilga": "bahrain",
+    "uk": "bahrain",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "999"
+    }
+  },
+  "BI": {
+    "ilga": "burundi",
+    "uk": "burundi",
+    "hdt": "burundi",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "article": "590",
+    "numbers": {
+      "Urgences": "112"
+    },
+    "limited": true
+  },
+  "BJ": {
+    "ilga": "benin",
+    "uk": "benin",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "118",
+      "Police": "117"
+    },
+    "limited": true
+  },
+  "BL": {
+    "ilga": "saint-barthélemy-france"
+  },
+  "BM": {
+    "ilga": "bermuda-uk",
+    "uk": "bermuda",
+    "helpline": true,
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "BN": {
+    "ilga": "brunei",
+    "uk": "brunei",
+    "hdt": "brunei",
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "991",
+      "Police": "993"
+    }
+  },
+  "BO": {
+    "ilga": "bolivia",
+    "uk": "bolivia",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "118",
+      "Police": "110"
+    }
+  },
+  "BQ": {
+    "ilga": "bonaire-sint-eustatius-and-saba-netherlands",
+    "uk": "bonaire-sint-eustatius-saba",
+    "numbers": {
+      "Ambulance et police": "911"
+    }
+  },
+  "BR": {
+    "ilga": "brazil",
+    "uk": "brazil",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "192",
+      "Police": "190"
+    }
+  },
+  "BS": {
+    "ilga": "bahamas",
+    "uk": "the-bahamas",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "BT": {
+    "ilga": "bhutan",
+    "uk": "bhutan",
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "112",
+      "Police": "113"
+    }
+  },
+  "BW": {
+    "ilga": "botswana",
+    "uk": "botswana",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "997",
+      "Police": "999"
+    }
+  },
+  "BY": {
+    "ilga": "belarus",
+    "uk": "belarus",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "103",
+      "Police": "102"
+    }
+  },
+  "BZ": {
+    "ilga": "belize",
+    "uk": "belize",
+    "un": true,
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "CA": {
+    "ilga": "canada",
+    "uk": "canada",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "CD": {
+    "ilga": "democratic-republic-of-congo",
+    "uk": "democratic-republic-of-the-congo",
+    "un": true,
+    "af": true,
+    "limited": true
+  },
+  "CF": {
+    "ilga": "central-african-republic",
+    "uk": "central-african-republic",
+    "un": true,
+    "af": true,
+    "limited": true
+  },
+  "CG": {
+    "ilga": "congo",
+    "uk": "congo",
+    "un": true,
+    "af": true,
+    "limited": true
+  },
+  "CH": {
+    "ilga": "switzerland",
+    "uk": "switzerland",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "144",
+      "Police": "117"
+    }
+  },
+  "CI": {
+    "ilga": "cote-divoire",
+    "uk": "cote-d-ivoire",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "185",
+      "Police": "110"
+    }
+  },
+  "CK": {
+    "ilga": "cook-islands-new-zealand"
+  },
+  "CL": {
+    "ilga": "chile",
+    "uk": "chile",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "131",
+      "Police": "133"
+    }
+  },
+  "CM": {
+    "ilga": "cameroon",
+    "uk": "cameroon",
+    "hdt": "cameroon",
+    "un": true,
+    "af": true,
+    "article": "347-1",
+    "numbers": {
+      "Ambulance": "112",
+      "Police": "117"
+    }
+  },
+  "CN": {
+    "ilga": "china",
+    "uk": "china",
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "120",
+      "Police": "110"
+    }
+  },
+  "CO": {
+    "ilga": "colombia",
+    "uk": "colombia",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance et police": "123"
+    }
+  },
+  "CR": {
+    "ilga": "costa-rica",
+    "uk": "costa-rica",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "CU": {
+    "ilga": "cuba",
+    "uk": "cuba",
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "104",
+      "Police": "106"
+    }
+  },
+  "CV": {
+    "ilga": "cape-verde",
+    "uk": "cape-verde",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "130",
+      "Police": "132"
+    }
+  },
+  "CW": {
+    "ilga": "curacao-netherlands",
+    "uk": "curacao",
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "912",
+      "Police": "911"
+    }
+  },
+  "CY": {
+    "ilga": "cyprus",
+    "uk": "cyprus",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "CZ": {
+    "ilga": "czechia",
+    "uk": "czechia",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "DE": {
+    "ilga": "germany",
+    "uk": "germany",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "DJ": {
+    "ilga": "djibouti",
+    "uk": "djibouti",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "numbers": {
+      "Police": "17"
+    }
+  },
+  "DK": {
+    "ilga": "denmark",
+    "uk": "denmark",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "DM": {
+    "ilga": "dominica",
+    "uk": "dominica",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "999"
+    }
+  },
+  "DO": {
+    "ilga": "dominican-republic",
+    "uk": "dominican-republic",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "911"
+    },
+    "limited": true
+  },
+  "DZ": {
+    "ilga": "algeria",
+    "uk": "algeria",
+    "hdt": "algeria",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "article": "338",
+    "numbers": {
+      "Ambulance": "1021",
+      "Police": "17"
+    }
+  },
+  "EC": {
+    "ilga": "ecuador",
+    "uk": "ecuador",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "EE": {
+    "ilga": "estonia",
+    "uk": "estonia",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "EG": {
+    "ilga": "egypt",
+    "uk": "egypt",
+    "hdt": "egypt",
+    "un": true,
+    "af": true,
+    "men": true,
+    "numbers": {
+      "Ambulance": "123",
+      "Police": "122"
+    }
+  },
+  "EH": {
+    "uk": "western-sahara",
+    "numbers": {
+      "Urgences": "150"
+    }
+  },
+  "ER": {
+    "ilga": "eritrea",
+    "uk": "eritrea",
+    "hdt": "eritrea",
+    "un": true,
+    "af": true,
+    "article": "310",
+    "numbers": {
+      "Police": "113"
+    }
+  },
+  "ES": {
+    "ilga": "spain",
+    "uk": "spain",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "ET": {
+    "ilga": "ethiopia",
+    "uk": "ethiopia",
+    "hdt": "ethiopia",
+    "un": true,
+    "af": true,
+    "article": "629",
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "FI": {
+    "ilga": "finland",
+    "uk": "finland",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "FJ": {
+    "ilga": "fiji",
+    "uk": "fiji",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "FK": {
+    "ilga": "falklandmalvinas-islands-ukargentina",
+    "uk": "falkland-islands",
+    "numbers": {
+      "Urgences": "999"
+    }
+  },
+  "FM": {
+    "ilga": "micronesia",
+    "uk": "federated-states-of-micronesia",
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "FO": {
+    "ilga": "faroe-islands-denmark",
+    "helpline": true
+  },
+  "FR": {
+    "ilga": "france",
+    "uk": "france",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112",
+      "SAMU": "15",
+      "Police": "17"
+    }
+  },
+  "GA": {
+    "ilga": "gabon",
+    "uk": "gabon",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "117",
+      "Police": "177"
+    }
+  },
+  "GB": {
+    "ilga": "united-kingdom",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Police": "999"
+    }
+  },
+  "GD": {
+    "ilga": "grenada",
+    "uk": "grenada",
+    "hdt": "grenada",
+    "un": true,
+    "helpline": true,
+    "men": true,
+    "numbers": {
+      "Police": "911"
+    }
+  },
+  "GE": {
+    "ilga": "georgia",
+    "uk": "georgia",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "GF": {
+    "ilga": "french-guiana-france",
+    "uk": "french-guiana",
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "GG": {
+    "ilga": "guernsey-uk",
+    "helpline": true
+  },
+  "GH": {
+    "ilga": "ghana",
+    "uk": "ghana",
+    "hdt": "ghana",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "men": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "GI": {
+    "ilga": "gibraltar-uk",
+    "uk": "gibraltar",
+    "helpline": true,
+    "numbers": {
+      "Urgences": "999"
+    }
+  },
+  "GL": {
+    "ilga": "greenland-denmark",
+    "helpline": true
+  },
+  "GM": {
+    "ilga": "gambia",
+    "uk": "the-gambia",
+    "hdt": "gambia",
+    "un": true,
+    "af": true,
+    "helpline": true
+  },
+  "GN": {
+    "ilga": "guinea",
+    "uk": "guinea",
+    "hdt": "guinea",
+    "un": true,
+    "af": true,
+    "article": "274",
+    "limited": true
+  },
+  "GP": {
+    "ilga": "guadeloupe-france",
+    "uk": "guadeloupe",
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "GQ": {
+    "ilga": "equatorial-guinea",
+    "uk": "equatorial-guinea",
+    "un": true,
+    "af": true
+  },
+  "GR": {
+    "ilga": "greece",
+    "uk": "greece",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "GS": {
+    "ilga": "south-georgias-and-sandwich-uk",
+    "uk": "south-georgia-and-south-sandwich-islands"
+  },
+  "GT": {
+    "ilga": "guatemala",
+    "uk": "guatemala",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "122",
+      "Police": "110"
+    }
+  },
+  "GU": {
+    "ilga": "guam-usa",
+    "helpline": true
+  },
+  "GW": {
+    "ilga": "guinea-bissau",
+    "uk": "guinea-bissau",
+    "un": true,
+    "af": true,
+    "numbers": {
+      "Ambulance": "1313",
+      "Police": "117"
+    }
+  },
+  "GY": {
+    "ilga": "guyana",
+    "uk": "guyana",
+    "hdt": "guyana",
+    "un": true,
+    "helpline": true,
+    "men": true,
+    "numbers": {
+      "Ambulance": "913",
+      "Police": "911"
+    }
+  },
+  "HK": {
+    "ilga": "hong-kong-china",
+    "uk": "hong-kong",
+    "helpline": true,
+    "numbers": {
+      "Urgences": "999"
+    }
+  },
+  "HN": {
+    "ilga": "honduras",
+    "uk": "honduras",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "HR": {
+    "ilga": "croatia",
+    "uk": "croatia",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "HT": {
+    "ilga": "haiti",
+    "uk": "haiti",
+    "un": true,
+    "helpline": true,
+    "limited": true
+  },
+  "HU": {
+    "ilga": "hungary",
+    "uk": "hungary",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "ID": {
+    "ilga": "indonesia",
+    "uk": "indonesia",
+    "hdt": "indonesia",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "118",
+      "Police": "110"
+    }
+  },
+  "IE": {
+    "ilga": "ireland",
+    "uk": "ireland",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "IL": {
+    "ilga": "israel",
+    "uk": "israel",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "101",
+      "Police": "100"
+    }
+  },
+  "IM": {
+    "ilga": "isle-of-man-uk",
+    "helpline": true
+  },
+  "IN": {
+    "ilga": "india",
+    "uk": "india",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "IO": {
+    "ilga": "british-indian-ocean-territory-uk",
+    "uk": "british-indian-ocean-territory"
+  },
+  "IQ": {
+    "ilga": "iraq",
+    "uk": "iraq",
+    "hdt": "iraq",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "122",
+      "Police": "911"
+    }
+  },
+  "IR": {
+    "ilga": "iran",
+    "uk": "iran",
+    "hdt": "iran",
+    "un": true,
+    "helpline": true,
+    "article": "233 et 234",
+    "numbers": {
+      "Ambulance": "115",
+      "Police": "110"
+    }
+  },
+  "IS": {
+    "ilga": "iceland",
+    "uk": "iceland",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "IT": {
+    "ilga": "italy",
+    "uk": "italy",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "JE": {
+    "ilga": "jersey-uk",
+    "helpline": true
+  },
+  "JM": {
+    "ilga": "jamaica",
+    "uk": "jamaica",
+    "hdt": "jamaica",
+    "un": true,
+    "helpline": true,
+    "men": true,
+    "numbers": {
+      "Ambulance": "110",
+      "Police": "119"
+    }
+  },
+  "JO": {
+    "ilga": "jordan",
+    "uk": "jordan",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "JP": {
+    "ilga": "japan",
+    "uk": "japan",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "119",
+      "Police": "110"
+    }
+  },
+  "KE": {
+    "ilga": "kenya",
+    "uk": "kenya",
+    "hdt": "kenya",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "men": true,
+    "article": "162",
+    "numbers": {
+      "Urgences": "999"
+    }
+  },
+  "KG": {
+    "ilga": "kyrgyzstan",
+    "uk": "kyrgyzstan",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "103",
+      "Police": "102"
+    }
+  },
+  "KH": {
+    "ilga": "cambodia",
+    "uk": "cambodia",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "119",
+      "Police": "117"
+    }
+  },
+  "KI": {
+    "ilga": "kiribati",
+    "uk": "kiribati",
+    "hdt": "kiribati",
+    "helpline": true,
+    "men": true,
+    "numbers": {
+      "Urgences": "999"
+    }
+  },
+  "KM": {
+    "ilga": "comoros",
+    "uk": "comoros",
+    "hdt": "comoros",
+    "af": true,
+    "article": "300",
+    "numbers": {
+      "Police": "117"
+    }
+  },
+  "KN": {
+    "ilga": "saint-kitts-and-nevis",
+    "uk": "st-kitts-and-nevis",
+    "numbers": {
+      "Ambulance et police": "911"
+    }
+  },
+  "KP": {
+    "ilga": "north-korea",
+    "uk": "north-korea",
+    "un": true
+  },
+  "KR": {
+    "ilga": "south-korea",
+    "uk": "south-korea",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "119",
+      "Police": "112"
+    }
+  },
+  "KW": {
+    "ilga": "kuwait",
+    "uk": "kuwait",
+    "hdt": "kuwait",
+    "un": true,
+    "helpline": true,
+    "men": true,
+    "article": "193",
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "KY": {
+    "ilga": "cayman-islands-uk",
+    "uk": "cayman-islands",
+    "helpline": true,
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "KZ": {
+    "ilga": "kazakhstan",
+    "uk": "kazakhstan",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "103",
+      "Police": "102"
+    }
+  },
+  "LA": {
+    "ilga": "laos",
+    "uk": "laos",
+    "un": true,
+    "helpline": true
+  },
+  "LB": {
+    "ilga": "lebanon",
+    "uk": "lebanon",
+    "hdt": "lebanon",
+    "un": true,
+    "helpline": true,
+    "men": true,
+    "article": "534",
+    "numbers": {
+      "Ambulance": "140",
+      "Police": "112"
+    }
+  },
+  "LC": {
+    "ilga": "saint-lucia",
+    "uk": "st-lucia",
+    "helpline": true,
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "LI": {
+    "ilga": "liechtenstein",
+    "uk": "liechtenstein",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "144",
+      "Police": "117"
+    }
+  },
+  "LK": {
+    "ilga": "sri-lanka",
+    "uk": "sri-lanka",
+    "hdt": "sri-lanka",
+    "un": true,
+    "helpline": true,
+    "article": "365",
+    "numbers": {
+      "Ambulance": "1990",
+      "Police": "119"
+    }
+  },
+  "LR": {
+    "ilga": "liberia",
+    "uk": "liberia",
+    "hdt": "liberia",
+    "un": true,
+    "af": true,
+    "helpline": true
+  },
+  "LS": {
+    "ilga": "lesotho",
+    "uk": "lesotho",
+    "un": true,
+    "af": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "LT": {
+    "ilga": "lithuania",
+    "uk": "lithuania",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "LU": {
+    "ilga": "luxembourg",
+    "uk": "luxembourg",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "LV": {
+    "ilga": "latvia",
+    "uk": "latvia",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "LY": {
+    "ilga": "libya",
+    "uk": "libya",
+    "hdt": "libya",
+    "un": true,
+    "af": true,
+    "article": "407",
+    "numbers": {
+      "Urgences": "1415"
+    }
+  },
+  "MA": {
+    "ilga": "morocco",
+    "uk": "morocco",
+    "hdt": "morocco",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "article": "489",
+    "numbers": {
+      "Ambulance": "150",
+      "Police": "190"
+    }
+  },
+  "MC": {
+    "ilga": "monaco",
+    "uk": "monaco",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences (mobile)": "112",
+      "Urgences (fixe)": "18"
+    }
+  },
+  "MD": {
+    "ilga": "moldova",
+    "uk": "moldova",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "ME": {
+    "ilga": "montenegro",
+    "uk": "montenegro",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "MF": {
+    "ilga": "saint-martin-france"
+  },
+  "MG": {
+    "ilga": "madagascar",
+    "uk": "madagascar",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences (mobile)": "117",
+      "Urgences (fixe)": "17"
+    }
+  },
+  "MH": {
+    "ilga": "marshall-islands",
+    "uk": "marshall-islands",
+    "un": true,
+    "numbers": {
+      "Ambulance": "625 4142",
+      "Police": "625 8666"
+    }
+  },
+  "MK": {
+    "ilga": "north-macedonia",
+    "uk": "north-macedonia",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "194",
+      "Police": "192"
+    }
+  },
+  "ML": {
+    "ilga": "mali",
+    "uk": "mali",
+    "hdt": "mali",
+    "un": true,
+    "af": true,
+    "article": "325-2",
+    "limited": true
+  },
+  "MM": {
+    "ilga": "myanmar",
+    "uk": "myanmar",
+    "hdt": "myanmar",
+    "helpline": true,
+    "men": true,
+    "numbers": {
+      "Ambulance": "192",
+      "Police": "199"
+    }
+  },
+  "MN": {
+    "ilga": "mongolia",
+    "uk": "mongolia",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "103",
+      "Police": "102"
+    }
+  },
+  "MO": {
+    "ilga": "macao-china",
+    "uk": "macao",
+    "helpline": true,
+    "numbers": {
+      "Urgences": "999"
+    }
+  },
+  "MP": {
+    "ilga": "northern-mariana-islands-usa",
+    "helpline": true
+  },
+  "MQ": {
+    "ilga": "martinique-france",
+    "uk": "martinique",
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "MR": {
+    "ilga": "mauritania",
+    "uk": "mauritania",
+    "hdt": "mauritania",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "article": "308",
+    "numbers": {
+      "Ambulance": "101",
+      "Police": "117"
+    },
+    "limited": true
+  },
+  "MS": {
+    "ilga": "montserrat-uk",
+    "uk": "montserrat",
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "MT": {
+    "ilga": "malta",
+    "uk": "malta",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "MU": {
+    "ilga": "mauritius",
+    "uk": "mauritius",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance et police": "999"
+    }
+  },
+  "MV": {
+    "ilga": "maldives",
+    "uk": "maldives",
+    "hdt": "maldives",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "102",
+      "Police": "119"
+    }
+  },
+  "MW": {
+    "ilga": "malawi",
+    "uk": "malawi",
+    "hdt": "malawi",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "limited": true
+  },
+  "MX": {
+    "ilga": "mexico",
+    "uk": "mexico",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "MY": {
+    "ilga": "malaysia",
+    "uk": "malaysia",
+    "hdt": "malaysia",
+    "helpline": true,
+    "numbers": {
+      "Police et ambulance": "999"
+    }
+  },
+  "MZ": {
+    "ilga": "mozambique",
+    "uk": "mozambique",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "NA": {
+    "ilga": "namibia",
+    "uk": "namibia",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "10111"
+    }
+  },
+  "NC": {
+    "ilga": "new-caledonia-france",
+    "uk": "new-caledonia",
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "15",
+      "Police": "17"
+    }
+  },
+  "NE": {
+    "ilga": "niger",
+    "uk": "niger",
+    "hdt": "niger",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "15",
+      "Police": "17"
+    }
+  },
+  "NG": {
+    "ilga": "nigeria",
+    "uk": "nigeria",
+    "hdt": "nigeria",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    },
+    "limited": true
+  },
+  "NI": {
+    "ilga": "nicaragua",
+    "uk": "nicaragua",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "NL": {
+    "ilga": "netherlands",
+    "uk": "netherlands",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "NO": {
+    "ilga": "norway",
+    "uk": "norway",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "113",
+      "Police": "112"
+    }
+  },
+  "NP": {
+    "ilga": "nepal",
+    "uk": "nepal",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "102",
+      "Police": "100"
+    }
+  },
+  "NR": {
+    "ilga": "nauru",
+    "uk": "naoero",
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "111",
+      "Police": "110"
+    }
+  },
+  "NU": {
+    "ilga": "niue-new-zealand"
+  },
+  "NZ": {
+    "ilga": "new-zealand",
+    "uk": "new-zealand",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "111"
+    }
+  },
+  "OM": {
+    "ilga": "oman",
+    "uk": "oman",
+    "hdt": "oman",
+    "un": true,
+    "helpline": true,
+    "article": "261",
+    "numbers": {
+      "Urgences": "9999"
+    }
+  },
+  "PA": {
+    "ilga": "panama",
+    "uk": "panama",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "PE": {
+    "ilga": "peru",
+    "uk": "peru",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "106",
+      "Police": "105"
+    }
+  },
+  "PF": {
+    "ilga": "french-polynesia-france",
+    "uk": "french-polynesia",
+    "numbers": {
+      "Ambulance": "15",
+      "Police": "17"
+    }
+  },
+  "PG": {
+    "ilga": "papua-new-guinea",
+    "uk": "papua-new-guinea",
+    "hdt": "papua-new-guinea",
+    "un": true,
+    "helpline": true,
+    "men": true,
+    "numbers": {
+      "Ambulance": "111",
+      "Police": "112"
+    }
+  },
+  "PH": {
+    "ilga": "philippines",
+    "uk": "philippines",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "PK": {
+    "ilga": "pakistan",
+    "uk": "pakistan",
+    "hdt": "pakistan",
+    "un": true,
+    "helpline": true,
+    "men": true,
+    "article": "377",
+    "numbers": {
+      "Ambulance et incendie": "1122",
+      "Police": "15"
+    }
+  },
+  "PL": {
+    "ilga": "poland",
+    "uk": "poland",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "PM": {
+    "ilga": "saint-pierre-and-miquelon-france",
+    "uk": "st-pierre-and-miquelon",
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "PN": {
+    "ilga": "pitcairn-islands-uk",
+    "uk": "pitcairn-island"
+  },
+  "PR": {
+    "ilga": "puerto-rico-usa",
+    "helpline": true
+  },
+  "PS": {
+    "ilga": "palestine",
+    "uk": "palestine",
+    "hdt": "palestine",
+    "un": true,
+    "helpline": true,
+    "men": true,
+    "limited": true
+  },
+  "PT": {
+    "ilga": "portugal",
+    "uk": "portugal",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "PW": {
+    "ilga": "palau",
+    "uk": "palau",
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "PY": {
+    "ilga": "paraguay",
+    "uk": "paraguay",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "141",
+      "Police": "911"
+    }
+  },
+  "QA": {
+    "ilga": "qatar",
+    "uk": "qatar",
+    "hdt": "qatar",
+    "un": true,
+    "helpline": true,
+    "article": "281",
+    "numbers": {
+      "Urgences": "999"
+    }
+  },
+  "RE": {
+    "ilga": "reunion-france",
+    "uk": "reunion",
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "RO": {
+    "ilga": "romania",
+    "uk": "romania",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "RS": {
+    "ilga": "serbia",
+    "uk": "serbia",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "RU": {
+    "ilga": "russia",
+    "uk": "russia",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "RW": {
+    "ilga": "rwanda",
+    "uk": "rwanda",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance et police": "112"
+    }
+  },
+  "SA": {
+    "ilga": "saudi-arabia",
+    "uk": "saudi-arabia",
+    "hdt": "saudi-arabia",
+    "numbers": {
+      "Urgences (SIM locale)": "911",
+      "Urgences (SIM étrangère)": "112"
+    }
+  },
+  "SB": {
+    "ilga": "solomon-islands",
+    "uk": "solomon-islands",
+    "hdt": "solomon-islands",
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "111",
+      "Police": "999"
+    }
+  },
+  "SC": {
+    "ilga": "seychelles",
+    "uk": "seychelles",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "999"
+    }
+  },
+  "SD": {
+    "ilga": "sudan",
+    "uk": "sudan",
+    "hdt": "sudan",
+    "un": true,
+    "af": true,
+    "numbers": {
+      "Urgences": "999"
+    },
+    "limited": true
+  },
+  "SE": {
+    "ilga": "sweden",
+    "uk": "sweden",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "SG": {
+    "ilga": "singapore",
+    "uk": "singapore",
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "995",
+      "Police": "999"
+    }
+  },
+  "SH": {
+    "ilga": "saint-helena-ascension-and-tristan-da-cunha-uk",
+    "uk": "st-helena-ascension-and-tristan-da-cunha"
+  },
+  "SI": {
+    "ilga": "slovenia",
+    "uk": "slovenia",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "SK": {
+    "ilga": "slovakia",
+    "uk": "slovakia",
+    "un": true,
+    "eu": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "SL": {
+    "ilga": "sierra-leone",
+    "uk": "sierra-leone",
+    "hdt": "sierra-leone",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "men": true,
+    "article": "61",
+    "numbers": {
+      "Urgences": "117"
+    }
+  },
+  "SM": {
+    "ilga": "san-marino",
+    "uk": "san-marino",
+    "un": true,
+    "numbers": {
+      "Ambulance": "118",
+      "Police": "112"
+    }
+  },
+  "SN": {
+    "ilga": "senegal",
+    "uk": "senegal",
+    "hdt": "senegal",
+    "un": true,
+    "af": true,
+    "article": "319",
+    "numbers": {
+      "Pompiers": "18",
+      "Police": "17"
+    },
+    "limited": true
+  },
+  "SO": {
+    "ilga": "somalia",
+    "uk": "somalia",
+    "hdt": "somalia",
+    "un": true,
+    "af": true,
+    "article": "409",
+    "numbers": {
+      "Ambulance": "999",
+      "Police": "888"
+    },
+    "limited": true
+  },
+  "SR": {
+    "ilga": "suriname",
+    "uk": "suriname",
+    "un": true,
+    "numbers": {
+      "Urgences": "115"
+    }
+  },
+  "SS": {
+    "ilga": "south-sudan",
+    "uk": "south-sudan",
+    "hdt": "south-sudan",
+    "un": true,
+    "af": true,
+    "men": true,
+    "limited": true
+  },
+  "ST": {
+    "ilga": "sao-tome-e-principe",
+    "uk": "sao-tome-and-principe",
+    "un": true,
+    "af": true
+  },
+  "SV": {
+    "ilga": "el-salvador",
+    "uk": "el-salvador",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "SX": {
+    "ilga": "sint-maarten-netherlands",
+    "uk": "sint-maarten",
+    "numbers": {
+      "Ambulance et police": "911"
+    }
+  },
+  "SY": {
+    "ilga": "syria",
+    "uk": "syria",
+    "hdt": "syria",
+    "un": true,
+    "article": "520",
+    "limited": true
+  },
+  "SZ": {
+    "ilga": "eswatini",
+    "uk": "eswatini",
+    "hdt": "eswatini",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "men": true,
+    "numbers": {
+      "Ambulance": "977",
+      "Police": "999"
+    }
+  },
+  "TC": {
+    "ilga": "turks-and-caicos-uk",
+    "uk": "turks-and-caicos-islands",
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "TD": {
+    "ilga": "chad",
+    "uk": "chad",
+    "hdt": "chad",
+    "un": true,
+    "af": true,
+    "article": "354",
+    "numbers": {
+      "Ambulance": "112",
+      "Police": "2020"
+    }
+  },
+  "TG": {
+    "ilga": "togo",
+    "uk": "togo",
+    "hdt": "togo",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "article": "392 et 393",
+    "numbers": {
+      "Ambulance": "8200",
+      "Police": "117"
+    }
+  },
+  "TH": {
+    "ilga": "thailand",
+    "uk": "thailand",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "1669",
+      "Police": "191"
+    }
+  },
+  "TJ": {
+    "ilga": "tajikistan",
+    "uk": "tajikistan",
+    "un": true,
+    "numbers": {
+      "Ambulance (mobile)": "103",
+      "Police (mobile)": "102"
+    }
+  },
+  "TK": {
+    "ilga": "tokelau-new-zealand"
+  },
+  "TL": {
+    "ilga": "east-timor",
+    "uk": "timor-leste",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "110",
+      "Police": "112"
+    }
+  },
+  "TM": {
+    "ilga": "turkmenistan",
+    "uk": "turkmenistan",
+    "hdt": "turkmenistan",
+    "un": true,
+    "helpline": true,
+    "men": true,
+    "article": "133"
+  },
+  "TN": {
+    "ilga": "tunisia",
+    "uk": "tunisia",
+    "hdt": "tunisia",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "article": "230",
+    "numbers": {
+      "Ambulance": "190",
+      "Police en ville": "197"
+    }
+  },
+  "TO": {
+    "ilga": "tonga",
+    "uk": "tonga",
+    "hdt": "tonga",
+    "helpline": true,
+    "men": true
+  },
+  "TR": {
+    "ilga": "turkiye",
+    "uk": "turkey",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "TT": {
+    "ilga": "trinidad-and-tobago",
+    "uk": "trinidad-and-tobago",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "811",
+      "Police": "999"
+    }
+  },
+  "TV": {
+    "ilga": "tuvalu",
+    "uk": "tuvalu",
+    "hdt": "tuvalu",
+    "men": true,
+    "numbers": {
+      "Ambulance": "999",
+      "Police": "911"
+    }
+  },
+  "TW": {
+    "ilga": "taiwan-china",
+    "uk": "taiwan",
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "119",
+      "Police": "110"
+    }
+  },
+  "TZ": {
+    "ilga": "tanzania",
+    "uk": "tanzania",
+    "hdt": "tanzania",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "article": "138A",
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "UA": {
+    "ilga": "ukraine",
+    "uk": "ukraine",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "103",
+      "Police": "102"
+    }
+  },
+  "UG": {
+    "ilga": "uganda",
+    "uk": "uganda",
+    "hdt": "uganda",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "article": "145",
+    "numbers": {
+      "Urgences": "999"
+    }
+  },
+  "US": {
+    "ilga": "united-states-of-america",
+    "uk": "usa",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "UY": {
+    "ilga": "uruguay",
+    "uk": "uruguay",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "UZ": {
+    "ilga": "uzbekistan",
+    "uk": "uzbekistan",
+    "hdt": "uzbekistan",
+    "un": true,
+    "men": true,
+    "article": "120",
+    "numbers": {
+      "Ambulance": "103",
+      "Police": "102"
+    }
+  },
+  "VA": {
+    "ilga": "vatican"
+  },
+  "VC": {
+    "ilga": "saint-vincent-and-the-grenadines",
+    "uk": "st-vincent-and-the-grenadines",
+    "hdt": "saint-vincent-and-the-grenadines",
+    "un": true,
+    "numbers": {
+      "Ambulance": "911",
+      "Police": "999"
+    }
+  },
+  "VE": {
+    "ilga": "venezuela",
+    "uk": "venezuela",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "VG": {
+    "ilga": "british-virgin-islands-uk",
+    "uk": "british-virgin-islands",
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "VI": {
+    "ilga": "us-virgin-islands-usa",
+    "helpline": true
+  },
+  "VN": {
+    "ilga": "vietnam",
+    "uk": "vietnam",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "115",
+      "Police": "113"
+    }
+  },
+  "VU": {
+    "ilga": "vanuatu",
+    "uk": "vanuatu",
+    "un": true,
+    "helpline": true,
+    "numbers": {
+      "Ambulance": "115",
+      "Police": "111"
+    }
+  },
+  "WF": {
+    "ilga": "wallis-and-futuna-france",
+    "uk": "wallis-and-futuna",
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "WS": {
+    "ilga": "samoa",
+    "uk": "samoa",
+    "hdt": "samoa",
+    "un": true,
+    "helpline": true,
+    "men": true,
+    "numbers": {
+      "Urgences": "911"
+    }
+  },
+  "XK": {
+    "ilga": "kosovo",
+    "uk": "kosovo",
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "YE": {
+    "ilga": "yemen",
+    "uk": "yemen",
+    "hdt": "yemen",
+    "un": true,
+    "helpline": true,
+    "article": "264",
+    "limited": true
+  },
+  "YT": {
+    "ilga": "mayotte-france",
+    "uk": "mayotte",
+    "helpline": true,
+    "numbers": {
+      "Urgences": "112"
+    }
+  },
+  "ZA": {
+    "ilga": "south-africa",
+    "uk": "south-africa",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "numbers": {
+      "Urgences (mobile)": "112",
+      "Ambulance": "10177",
+      "Police": "10111"
+    }
+  },
+  "ZM": {
+    "ilga": "zambia",
+    "uk": "zambia",
+    "hdt": "zambia",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "article": "155",
+    "numbers": {
+      "Ambulance": "992",
+      "Police": "991"
+    }
+  },
+  "ZW": {
+    "ilga": "zimbabwe",
+    "uk": "zimbabwe",
+    "hdt": "zimbabwe",
+    "un": true,
+    "af": true,
+    "helpline": true,
+    "men": true,
+    "article": "73",
+    "numbers": {
+      "Urgences": "112"
+    }
+  }
+}

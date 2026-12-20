@@ -1,0 +1,297 @@
+{
+  "guides": [
+    {
+      "theme": "rose",
+      "icon": "heart",
+      "refs": [
+        "post",
+        "contracept",
+        "nhs",
+        "children"
+      ]
+    },
+    {
+      "theme": "violet",
+      "icon": "shield",
+      "refs": [
+        "help",
+        "sogi"
+      ]
+    },
+    {
+      "theme": "sky",
+      "icon": "chat",
+      "refs": [
+        "help",
+        "children"
+      ]
+    },
+    {
+      "theme": "mint",
+      "icon": "scale",
+      "refs": [
+        "sogi",
+        "ilga"
+      ]
+    },
+    {
+      "theme": "sun",
+      "icon": "lock",
+      "refs": [
+        "take",
+        "stop"
+      ]
+    },
+    {
+      "theme": "mint",
+      "icon": "home",
+      "refs": [
+        "children",
+        "rainbow",
+        "help"
+      ]
+    },
+    {
+      "theme": "sky",
+      "icon": "screen",
+      "refs": [
+        "stop",
+        "take"
+      ]
+    },
+    {
+      "theme": "violet",
+      "icon": "people",
+      "refs": [
+        "nhs",
+        "children"
+      ]
+    },
+    {
+      "icon": "screen",
+      "theme": "violet",
+      "refs": [
+        "take",
+        "stop"
+      ]
+    },
+    {
+      "icon": "chat",
+      "theme": "rose",
+      "refs": [
+        "help",
+        "nhs"
+      ]
+    }
+  ],
+  "texts": [
+    [
+      "declaration",
+      "sogi"
+    ],
+    [
+      "pact",
+      "treaty"
+    ],
+    [
+      "africa"
+    ],
+    [
+      "europe"
+    ],
+    [
+      "job"
+    ]
+  ],
+  "faq": [
+    [],
+    [],
+    [
+      "children"
+    ],
+    [],
+    []
+  ],
+  "laws": {
+    "FR": [
+      [
+        "frviol"
+      ],
+      [
+        "frdisc",
+        "frdef"
+      ]
+    ],
+    "BE": [
+      [
+        "be"
+      ],
+      [
+        "cpvs"
+      ]
+    ],
+    "CH": [
+      [
+        "ch"
+      ]
+    ],
+    "CA": [
+      [
+        "ca"
+      ]
+    ],
+    "LU": [
+      [
+        "lu"
+      ]
+    ],
+    "GB": [
+      [
+        "gb",
+        "gb2"
+      ]
+    ],
+    "ES": [
+      [
+        "es"
+      ]
+    ],
+    "ZA": [
+      [
+        "za"
+      ]
+    ],
+    "AU": [
+      [
+        "au"
+      ]
+    ],
+    "AR": [
+      [
+        "ar"
+      ]
+    ],
+    "US": [
+      [
+        "us"
+      ]
+    ],
+    "PH": [
+      [
+        "ph"
+      ]
+    ],
+    "CM": [
+      [
+        "cmcode"
+      ]
+    ],
+    "TN": [
+      [
+        "tncode"
+      ]
+    ],
+    "DE": [
+      [
+        "de1",
+        "de2"
+      ]
+    ],
+    "UY": [
+      [
+        "uy"
+      ]
+    ],
+    "CD": [
+      [
+        "constitutionCD"
+      ]
+    ],
+    "CI": [
+      [
+        "constitutionCI"
+      ]
+    ],
+    "SN": [
+      [
+        "constitutionSN"
+      ]
+    ],
+    "MA": [
+      [
+        "constitutionMA"
+      ]
+    ],
+    "DZ": [
+      [
+        "constitutionDZ"
+      ]
+    ],
+    "CG": [
+      [
+        "constitutionCG"
+      ]
+    ],
+    "DJ": [
+      [
+        "constitutionDJ"
+      ]
+    ],
+    "HT": [
+      [
+        "constitutionHT"
+      ]
+    ],
+    "MG": [
+      [
+        "constitutionMG"
+      ]
+    ],
+    "PT": [
+      [
+        "constitutionPT"
+      ]
+    ],
+    "MX": [
+      [
+        "constitutionMX"
+      ]
+    ],
+    "BO": [
+      [
+        "constitutionBO"
+      ]
+    ],
+    "EC": [
+      [
+        "constitutionEC"
+      ]
+    ],
+    "BR": [
+      [
+        "constitutionBR"
+      ]
+    ],
+    "FJ": [
+      [
+        "constitutionFJ"
+      ]
+    ],
+    "NP": [
+      [
+        "constitutionNP"
+      ]
+    ]
+  },
+  "risks": {
+    "RU": "ru",
+    "GE": "ge",
+    "TT": "tt",
+    "EG": "",
+    "ID": "",
+    "PS": "",
+    "LB": "",
+    "NE": "",
+    "AF": ""
+  }
+}

@@ -1,0 +1,542 @@
+{
+  "sources": {
+    "declaration": "Déclaration universelle des droits de l’homme",
+    "pact": "Pacte international relatif aux droits civils et politiques",
+    "treaty": "États parties et réserves au Pacte",
+    "sogi": "ONU • Droits des personnes LGBTI",
+    "africa": "Commission africaine • Résolution 275",
+    "europe": "UE • Directive sur les droits des victimes",
+    "job": "UE • Directive sur l’égalité au travail",
+    "eu112": "Union européenne • Le 112",
+    "help": "Find A Helpline • Répertoire par pays",
+    "children": "Child Helpline International • Aide aux jeunes (en anglais)",
+    "post": "OMS • Traitement après une exposition au VIH (en anglais)",
+    "contracept": "OMS • Contraception d’urgence",
+    "nhs": "NHS • Soins après une agression sexuelle (en anglais)",
+    "take": "Take It Down • Images prises avant 18 ans",
+    "stop": "StopNCII • Images prises à l’âge adulte",
+    "rainbow": "Rainbow Railroad • Aide face aux persécutions (en anglais)",
+    "ilga": "ILGA World • Base de données juridiques (en anglais)",
+    "hdt": "Human Dignity Trust • Lois répressives (en anglais)",
+    "gov": "GOV.UK • Conseils et urgences par pays (en anglais)",
+    "frurg": "Service Public • Urgences en France",
+    "frviol": "Service Public • Viol et démarches pour les adultes",
+    "frdisc": "Service Public • Discrimination",
+    "frsos": "SOS homophobie • Écoute et horaires",
+    "frchild": "Allô 119 • Enfance en danger",
+    "frdef": "Défenseur des droits • Signaler une discrimination",
+    "be": "Unia • Orientation sexuelle",
+    "cpvs": "Centres de prise en charge des violences sexuelles",
+    "ca": "Gouvernement du Canada • Droits des personnes LGBTI",
+    "qc": "Interligne • Écoute LGBT+ au Québec",
+    "ch": "Aide aux victimes en Suisse",
+    "lu": "Centre pour l’égalité de traitement",
+    "gb": "Equality Act 2010 • Article 4 (en anglais)",
+    "gburg": "GOV.UK • Urgences (en anglais)",
+    "gb2": "EHRC • Discrimination liée à l’orientation sexuelle (en anglais)",
+    "za": "Ministère de la Justice • Constitution (en anglais)",
+    "es": "Bulletin officiel • Loi 4/2023 (en espagnol)",
+    "us": "Cour suprême • Arrêt Bostock (PDF en anglais)",
+    "ushelp": "RAINN • Aide après une agression sexuelle (en anglais)",
+    "au": "Registre fédéral • Sex Discrimination Act (en anglais)",
+    "ar": "Loi 26.743 • Identité de genre (en espagnol)",
+    "ph": "Safe Spaces Act • Loi 11313 (en anglais)",
+    "ru": "GOV.UK • Risques en Russie (en anglais)",
+    "ge": "GOV.UK • Risques en Géorgie (en anglais)",
+    "tt": "GOV.UK • Risques à Trinité-et-Tobago (en anglais)",
+    "cmcode": "Code pénal camerounais • OMPI, texte de 2016",
+    "tncode": "Loi organique n° 2017-58, texte en français",
+    "de1": "Loi générale sur l’égalité de traitement, § 1 (en allemand)",
+    "de2": "Champs d’application, § 2 (en allemand)",
+    "uy": "Centre d’information officielle • Loi 17.817 (en espagnol)",
+    "constitutionCD": "Constitute • Version de 2011 (en anglais)",
+    "constitutionCI": "Constitute • Version de 2016 (en anglais)",
+    "constitutionSN": "Constitute • Version de 2016 (en anglais)",
+    "constitutionMA": "Constitute • Version de 2011 (en anglais)",
+    "constitutionDZ": "Constitute • Version de 2020 (en anglais)",
+    "constitutionCG": "Constitute • Version de 2015 (en anglais)",
+    "constitutionDJ": "Constitute • Version de 2010 (en anglais)",
+    "constitutionHT": "Constitute • Version de 2012 (en anglais)",
+    "constitutionMG": "Constitute • Version de 2010 (en anglais)",
+    "constitutionPT": "Constitute • Version de 2005 (en anglais)",
+    "constitutionMX": "Constitute • Version de 2015 (en anglais)",
+    "constitutionBO": "Constitute • Version de 2009 (en anglais)",
+    "constitutionEC": "Constitute • Version de 2021 (en anglais)",
+    "constitutionBR": "Constitute • Version de 2017 (en anglais)",
+    "constitutionFJ": "Constitute • Version de 2013 (en anglais)",
+    "constitutionNP": "Constitute • Version de 2015 (en anglais)"
+  },
+  "guides": [
+    [
+      "Violences sexuelles",
+      "Viol, agression ou acte sexuel sans consentement.",
+      "Ce n’est pas votre faute. Votre orientation, votre identité, vos vêtements ou votre relation avec la personne ne justifient jamais une agression. Un accord peut être retiré à tout moment.",
+      [
+        [
+          "Vous mettre à l’abri",
+          "Si vous le pouvez, éloignez-vous de la personne et rejoignez un lieu sûr. En cas de danger ou de blessure grave, cherchez des secours immédiatement. Vous pouvez demander à une personne de confiance de rester près de vous."
+        ],
+        [
+          "Demander des soins sans attendre",
+          "Allez aux urgences ou dans un centre spécialisé, même sans blessure visible. Vous pouvez dire « J’ai subi une agression sexuelle. J’ai besoin de soins et d’un endroit calme. » Demandez qui aura accès aux informations et si un signalement est obligatoire."
+        ],
+        [
+          "Parler du VIH, des infections et du risque de grossesse",
+          "Demandez tout de suite si un traitement post-exposition au VIH est indiqué. Selon l’OMS, il doit commencer au plus vite, idéalement dans les 24 heures et au plus tard dans les 72 heures. Les délais locaux peuvent être plus courts. Demandez un dépistage et un suivi des infections. Si une grossesse est possible, certaines méthodes de contraception d’urgence peuvent être proposées jusqu’à 5 jours après. Même au-delà de ces délais, consultez."
+        ],
+        [
+          "Préserver vos options",
+          "Si vous le souhaitez, demandez rapidement un examen médico-légal et un certificat. Si possible, évitez de vous laver ou de changer de vêtements avant l’examen. Si vous l’avez déjà fait, vous pouvez toujours demander des soins et de l’aide. La priorité reste votre sécurité."
+        ],
+        [
+          "Choisir la suite",
+          "Une association peut vous accompagner et expliquer les risques et les délais d’une plainte. Si vous avez moins de 18 ans, cherchez un adulte de confiance extérieur à la situation ou une ligne d’aide pour les jeunes."
+        ]
+      ]
+    ],
+    [
+      "Violences physiques",
+      "Coups, blessures ou agression liée à votre identité.",
+      "Vous avez le droit de vous mettre à distance, même si la personne est un proche, un partenaire ou un membre de votre famille.",
+      [
+        [
+          "Vous éloigner du danger",
+          "Si vous pouvez sortir sans risque, rejoignez un lieu fréquenté ou une personne de confiance. Ne confrontez pas l’agresseur pour obtenir une preuve. Contactez les secours locaux si cela est sûr."
+        ],
+        [
+          "Faire examiner vos blessures",
+          "Une pression sur le cou, un coup à la tête, une perte de connaissance, une difficulté à respirer ou un saignement important nécessitent une aide médicale urgente, même si les marques sont discrètes."
+        ],
+        [
+          "Garder une trace si cela est sûr",
+          "Demandez un certificat médical. Notez les faits, les mots employés, les dates et les éventuels témoins sur un support sûr. Les propos LGBTphobes peuvent être importants pour établir le motif de l’agression."
+        ],
+        [
+          "Préparer un lieu de repli",
+          "Si vous partagez le logement de la personne, convenez d’un mot de code avec un proche et d’un lieu où vous retrouver. Prenez vos médicaments et papiers uniquement si cela ne retarde pas votre départ."
+        ]
+      ]
+    ],
+    [
+      "Harcèlement",
+      "Insultes, menaces ou intimidation en ligne et au quotidien.",
+      "Vous n’avez pas à répondre aux messages ni à affronter seul la personne qui vous vise.",
+      [
+        [
+          "Prendre les menaces au sérieux",
+          "Si la personne connaît votre adresse ou menace de vous suivre, allez dans un lieu sûr et prévenez un proche. En cas de danger immédiat, recherchez les secours adaptés."
+        ],
+        [
+          "Documenter les faits sans vous exposer",
+          "Si c’est sans danger, notez les dates, les profils et les adresses des publications. Gardez des captures des messages sur un appareil sûr. Certaines applications signalent les captures à l’expéditeur."
+        ],
+        [
+          "Limiter le contact",
+          "Signalez le compte et bloquez-le si cette action ne risque pas de provoquer des représailles. Depuis un appareil fiable, vérifiez les sessions ouvertes, le partage de position et les options de récupération de vos comptes."
+        ],
+        [
+          "Demander du soutien",
+          "À l’école ou au travail, contactez une personne de confiance. Avant de donner des noms, demandez qui recevra le signalement et si votre identité peut rester confidentielle."
+        ]
+      ]
+    ],
+    [
+      "Discrimination",
+      "Traitement injuste au travail, à l’école ou dans les services.",
+      "Un refus de soin, de logement ou d’embauche lié à votre orientation sexuelle ou à votre identité de genre peut ouvrir des recours selon le pays.",
+      [
+        [
+          "Identifier la décision",
+          "Notez la date, la demande formulée, la réponse obtenue et les paroles employées. Si c’est possible sans risque, demandez le motif de la décision par écrit."
+        ],
+        [
+          "Conserver les éléments utiles",
+          "Gardez les courriels, offres, règlements et coordonnées des témoins qui y consentent. Vérifiez la légalité d’un enregistrement avant d’en faire un."
+        ],
+        [
+          "Trouver le bon interlocuteur",
+          "Une association, un syndicat, un organisme de défense des droits ou un juriste peut vous aider à identifier la loi applicable et les délais. Précisez si vous craignez des représailles ou une révélation de votre identité."
+        ]
+      ]
+    ],
+    [
+      "Chantage et outing",
+      "Menace de dévoiler votre identité ou de diffuser des images intimes.",
+      "Personne n’a le droit de décider à votre place quand révéler votre orientation ou votre identité. Une menace de diffusion est à prendre au sérieux.",
+      [
+        [
+          "Réduire les risques",
+          "Évitez de payer, d’envoyer de nouvelles images ou de vous rendre à un rendez-vous imposé. Prévenez une personne sûre, surtout si la révélation de votre identité pourrait vous faire perdre votre logement."
+        ],
+        [
+          "Conserver les menaces",
+          "Gardez si possible le pseudonyme, les messages de menace et les liens. Ne faites pas de copie d’une image sexuelle de mineur et ne la transférez pas. Sécurisez vos comptes depuis un appareil fiable."
+        ],
+        [
+          "Limiter la diffusion",
+          "Signalez les contenus à la plateforme. Pour des images intimes déjà sur votre appareil, Take It Down peut aider si vous aviez moins de 18 ans au moment de la prise de vue. Si vous étiez adulte, consultez StopNCII. Ces services agissent sur les plateformes participantes, sans garantie de suppression totale. Ne téléchargez pas une image pour utiliser ces services."
+        ]
+      ]
+    ],
+    [
+      "Rejet familial",
+      "Expulsion, pression familiale ou logement devenu dangereux.",
+      "Vous pouvez demander un hébergement et de l’aide sans avoir à justifier votre identité auprès de vos proches.",
+      [
+        [
+          "Trouver un abri pour aujourd’hui",
+          "Identifiez un proche fiable ou une structure d’hébergement. Si votre téléphone est surveillé, utilisez si possible un autre appareil pour les contacter."
+        ],
+        [
+          "Prévoir un départ sûr",
+          "Si cela ne vous met pas en danger, emportez vos papiers, médicaments, argent, chargeur et numéros utiles. Évitez d’annoncer votre destination à une personne qui vous menace."
+        ],
+        [
+          "Si vous avez moins de 18 ans",
+          "Parlez à un adulte sûr en dehors du foyer, par exemple à l’infirmerie scolaire. Une ligne d’aide aux jeunes peut vous orienter vers les services de protection de l’enfance."
+        ],
+        [
+          "Si vous risquez des persécutions",
+          "Une association spécialisée peut vous informer sur les possibilités de protection. Rainbow Railroad examine certaines demandes individuelles, sans garantie de prise en charge ni d’évacuation."
+        ]
+      ]
+    ],
+    [
+      "Sécurité numérique",
+      "Téléphone surveillé, compte compromis ou rendez-vous en ligne.",
+      "Si une personne contrôle votre téléphone, certains changements de réglages peuvent l’alerter. Choisissez d’abord un moyen sûr de demander conseil.",
+      [
+        [
+          "Vérifier les accès",
+          "Depuis un appareil fiable, examinez les sessions connectées, les albums partagés, la localisation et les moyens de récupération. Si c’est sûr, changez les mots de passe et activez une seconde étape de connexion."
+        ],
+        [
+          "Faire attention aux traces",
+          "Les notifications, appels, fichiers et onglets synchronisés peuvent révéler vos démarches. Le mode privé et la sortie rapide ne vous rendent pas invisible."
+        ],
+        [
+          "Préparer un premier rendez-vous",
+          "Choisissez un lieu public, gardez votre propre moyen de retour et convenez d’une heure de contact avec un proche sûr. Vous pouvez partir à tout moment. Une agression reste de la responsabilité de son auteur."
+        ]
+      ]
+    ],
+    [
+      "Aider un proche",
+      "Écouter une victime et l’accompagner dans ses démarches.",
+      "« Je te crois. Ce n’est pas ta faute. De quoi as-tu besoin maintenant ? » Ces mots peuvent ouvrir la conversation.",
+      [
+        [
+          "Écouter sans enquêter",
+          "Laissez la personne choisir ce qu’elle veut raconter. Demandez avant de la toucher ou de prévenir quelqu’un. Respectez son prénom et ses pronoms."
+        ],
+        [
+          "Proposer une aide concrète",
+          "Offrez de chercher un centre de soins, de venir la chercher ou de rester auprès d’elle. En cas d’urgence vitale, cherchez immédiatement de l’aide."
+        ],
+        [
+          "Respecter la confidentialité",
+          "Évitez de révéler son orientation ou son identité à son entourage. Ne promettez pas un secret absolu si une obligation de protection ou de signalement peut exister, notamment pour un enfant en danger."
+        ],
+        [
+          "Rester disponible",
+          "Proposez de reprendre contact à un moment convenu sur un canal sûr. Laissez-lui le choix du rythme des démarches."
+        ]
+      ]
+    ],
+    [
+      "Images truquées et IA",
+      "Deepfakes intimes, faux profils ou usurpation d’identité.",
+      "Une image fabriquée peut causer un préjudice réel. Vous pouvez demander de l’aide sans devoir démontrer qu’elle est fausse.",
+      [
+        [
+          "Éviter la diffusion",
+          "Ne relayez pas le contenu pour le faire vérifier. Relevez l’adresse de la publication, le compte, la date et les menaces si cela est sûr. Ne téléchargez jamais de contenu sexuel représentant une personne mineure."
+        ],
+        [
+          "Demander un retrait",
+          "Sur la plateforme, signalez l’usurpation ou l’image intime non consentie et précisez si elle est générée par IA. Gardez la référence du signalement. Les services de blocage ont des critères différents selon l’âge et le type d’image."
+        ],
+        [
+          "Protéger vos proches",
+          "En cas de demande d’argent par appel vocal ou vidéo, reprenez contact par un canal connu avant toute action. Convenez en privé d’un moyen de vérifier les prochaines demandes."
+        ]
+      ]
+    ],
+    [
+      "Rencontres à risque",
+      "Piège, pression, menace ou suspicion de soumission chimique.",
+      "Un rendez-vous ne vous engage à rien. Vous pouvez interrompre une rencontre, même si vous l’avez proposée.",
+      [
+        [
+          "Rejoindre du monde",
+          "Si le lieu change au dernier moment ou si vous vous sentez en danger, rejoignez un endroit fréquenté. Demandez au personnel d’appeler un proche ou des secours sûrs. N’acceptez pas de rentrer avec la personne qui vous inquiète."
+        ],
+        [
+          "En cas de malaise inhabituel",
+          "En cas de confusion soudaine, somnolence anormale, perte de mémoire ou suspicion de drogue à votre insu, demandez des soins urgents. Évitez de conduire ou de rester seul. Dites rapidement au personnel médical ce que vous suspectez, car certaines substances disparaissent vite."
+        ],
+        [
+          "Après un piège",
+          "Si une agression sexuelle a pu se produire, demandez des soins immédiatement. Si cela est sûr, gardez les identifiants du profil, la date et les menaces. Signalez le profil en tenant compte du risque de révéler votre identité."
+        ]
+      ]
+    ]
+  ],
+  "texts": [
+    [
+      "Déclaration universelle des droits de l’homme",
+      "Les articles 1, 2, 3, 5, 7 et 12 affirment la dignité, l’égalité, la sécurité, le respect de la vie privée et l’interdiction des traitements cruels. Ces principes s’appliquent à chaque personne. La Déclaration est un texte de référence, sans procédure de plainte propre."
+    ],
+    [
+      "Pacte international relatif aux droits civils et politiques",
+      "Les articles 2, 7, 17 et 26 engagent les États parties à garantir les droits du Pacte, à protéger la vie privée et l’égalité devant la loi, à interdire les traitements cruels et à prévoir un recours utile. Les réserves et les procédures varient selon l’État."
+    ],
+    [
+      "Afrique • Résolution 275",
+      "En 2014, la Commission africaine des droits de l’homme et des peuples a condamné les agressions, les viols et les autres violences liées à l’orientation sexuelle ou à l’identité de genre réelle ou supposée. Elle demande aux États d’enquêter et de poursuivre les auteurs. Cette résolution ne crée pas de procédure pénale nationale."
+    ],
+    [
+      "Union européenne • Droits des victimes",
+      "La directive 2012/29/UE prévoit un accueil sans discrimination, l’accès à des services d’aide et l’évaluation des besoins de protection des victimes. Les articles 8 et 22 sont particulièrement utiles. Vérifiez les règles nationales et le champ d’application de la directive."
+    ],
+    [
+      "Union européenne • Égalité au travail",
+      "La directive 2000/78/CE interdit notamment les discriminations liées à l’orientation sexuelle dans l’emploi et la formation professionnelle. Les articles 1 à 3 précisent les situations couvertes. Les démarches dépendent du droit national."
+    ]
+  ],
+  "faq": [
+    [
+      "Dois-je porter plainte pour recevoir des soins ?",
+      "En cas de blessure ou après une agression sexuelle, cherchez des soins sans attendre. Demandez au service médical ce qui est confidentiel, quelles démarches sont facultatives et quand une déclaration est obligatoire. Les règles dépendent du pays et de votre âge."
+    ],
+    [
+      "Que faire si révéler mon identité me met en danger ?",
+      "Commencez par décrire votre besoin immédiat, par exemple « Je ne suis pas en sécurité chez moi. » Avant de donner des détails personnels, demandez à une association ou à un juriste de confiance comment vos informations seront utilisées. Privilégiez un appareil auquel la personne qui vous menace n’a pas accès."
+    ],
+    [
+      "Comment trouver de l’aide avant 18 ans ?",
+      "Adressez-vous à un adulte de confiance qui ne participe pas aux violences. Vous pouvez aussi contacter un service d’aide aux jeunes et lui demander ce qui restera confidentiel. Si votre foyer est dangereux, dites-le dès le premier échange."
+    ],
+    [
+      "Que fait la sortie rapide ?",
+      "Le bouton « Sortie rapide » ou la touche Échap remplace cette page par une horloge neutre et réinitialise vos choix. L’historique, les traces réseau, l’icône installée et la copie hors ligne peuvent rester visibles."
+    ],
+    [
+      "Ces informations remplacent-elles un avis juridique ?",
+      "Non. Prisme propose des repères et des liens vers les sources. Les lois, les délais et leur application évoluent. Un juriste connaissant la situation locale pourra vérifier vos options avant une démarche."
+    ]
+  ],
+  "laws": {
+    "FR": [
+      [
+        "Viol et agression sexuelle",
+        "Les articles 222-22 et suivants du Code pénal protègent le consentement. Le silence ou l’absence de réaction ne suffisent pas à établir un accord. Un viol peut être commis dans un couple. Un service hospitalier peut vous soigner et constater les blessures."
+      ],
+      [
+        "Discrimination",
+        "Les articles 225-1 et 225-2 du Code pénal visent notamment l’orientation sexuelle et l’identité de genre. Un refus d’embauche ou de service pour ce motif peut constituer un délit. Le Défenseur des droits peut vous orienter."
+      ]
+    ],
+    "BE": [
+      [
+        "Loi antidiscrimination du 10 mai 2007",
+        "L’orientation sexuelle est un critère protégé. Pour un refus d’emploi, de logement ou de service, Unia peut vous renseigner sur la démarche et l’organisme compétent selon la région."
+      ],
+      [
+        "Après une violence sexuelle",
+        "Les centres spécialisés réunissent des équipes de soins et de soutien. Consultez la liste pour trouver le centre le plus proche."
+      ]
+    ],
+    "CH": [
+      [
+        "Loi sur l’aide aux victimes (LAVI)",
+        "Une personne dont l’intégrité physique, psychique ou sexuelle a été directement atteinte par une infraction en Suisse peut demander une consultation gratuite et confidentielle. Un centre peut aussi expliquer les démarches juridiques."
+      ]
+    ],
+    "CA": [
+      [
+        "Égalité et droits de la personne",
+        "La Loi canadienne sur les droits de la personne interdit notamment les discriminations liées à l’orientation sexuelle, à l’identité ou à l’expression de genre dans les domaines de compétence fédérale. Pour de nombreux emplois, services et logements, consultez la commission de votre province ou territoire."
+      ]
+    ],
+    "LU": [
+      [
+        "Loi du 28 novembre 2006",
+        "Le Centre pour l’égalité de traitement informe sur les discriminations liées notamment à l’orientation sexuelle. Vous pouvez lui signaler un fait pour connaître vos options."
+      ]
+    ],
+    "GB": [
+      [
+        "Grande-Bretagne • Equality Act 2010",
+        "En Angleterre, en Écosse et au pays de Galles, l’article 4 énumère les caractéristiques protégées, dont l’orientation sexuelle et la transition de genre (« gender reassignment »). Les règles sont différentes en Irlande du Nord."
+      ]
+    ],
+    "ES": [
+      [
+        "Loi 4/2023",
+        "Cette loi prévoit des mesures contre la discrimination et les violences envers les personnes LGBTI, dont des mesures de protection et d’accompagnement des victimes. Le titre III précise ces garanties."
+      ]
+    ],
+    "ZA": [
+      [
+        "Constitution • Article 9",
+        "La Constitution interdit expressément les discriminations injustes fondées sur l’orientation sexuelle, qu’elles proviennent de l’État ou de personnes privées. L’article 12 protège aussi contre les violences."
+      ]
+    ],
+    "AU": [
+      [
+        "Sex Discrimination Act 1984",
+        "La loi fédérale protège notamment l’orientation sexuelle, l’identité de genre et le statut intersexe dans des domaines tels que le travail et les services. Des exceptions existent. Voir les articles 5A à 5C."
+      ]
+    ],
+    "AR": [
+      [
+        "Loi 26.743 • Identité de genre",
+        "Les articles 1 et 12 reconnaissent le droit au respect de son identité de genre. La loi prévoit notamment l’emploi du prénom choisi, sur demande, même si le document d’identité en indique un autre."
+      ]
+    ],
+    "US": [
+      [
+        "Emploi • Arrêt Bostock de 2020",
+        "La Cour suprême a jugé qu’un employeur couvert par le titre VII du Civil Rights Act enfreint ce texte en licenciant une personne pour le seul fait qu’elle est homosexuelle ou transgenre. Les autres protections dépendent notamment de l’État."
+      ]
+    ],
+    "PH": [
+      [
+        "Safe Spaces Act • Loi 11313",
+        "L’article 11 vise notamment certaines insultes homophobes et transphobes dans l’espace public. La loi traite aussi du harcèlement sexuel en ligne et sur le lieu de travail."
+      ]
+    ],
+    "CM": [
+      [
+        "Viol • Article 296 du Code pénal",
+        "Le texte sanctionne le fait de contraindre une personne à des relations sexuelles par des violences physiques ou morales. Compte tenu du risque de poursuites lié à l’article 347-1, un conseil juridique confidentiel peut vous aider à évaluer les risques d’une plainte."
+      ]
+    ],
+    "TN": [
+      [
+        "Viol • Article 227 du Code pénal",
+        "Cet article, modifié par la loi de 2017, vise les actes de pénétration sexuelle sans consentement sur une personne de sexe féminin ou masculin. Avant de vous identifier, tenez compte des risques liés à l’article 230."
+      ]
+    ],
+    "DE": [
+      [
+        "Égalité de traitement • AGG, §§ 1 et 2",
+        "La loi protège notamment contre les discriminations liées à l’identité sexuelle. Elle couvre, sous certaines conditions, le recrutement, la rémunération, l’accès à la formation et d’autres situations professionnelles."
+      ]
+    ],
+    "UY": [
+      [
+        "Loi 17.817 • Article 2",
+        "La définition de la discrimination inclut les violences physiques et morales fondées sur l’orientation ou l’identité sexuelle lorsqu’elles font obstacle à l’exercice égal des droits."
+      ]
+    ],
+    "CD": [
+      [
+        "Constitution • Articles 15 et 16",
+        "Les pouvoirs publics doivent veiller à éliminer les violences sexuelles. Le texte protège aussi l’intégrité physique de toute personne. Vérifiez les éventuelles modifications avec un juriste local."
+      ]
+    ],
+    "CI": [
+      [
+        "Constitution • Article 5",
+        "Ce texte interdit les violences physiques, les traitements cruels, dégradants ou humiliants et les autres formes d’atteinte à la dignité humaine. Vérifiez les éventuelles modifications avec un juriste local."
+      ]
+    ],
+    "SN": [
+      [
+        "Constitution • Article 7",
+        "La Constitution affirme le devoir de protection de l’État et le droit de chacun à la sécurité et à l’intégrité corporelle. Ce principe général coexiste avec les risques liés à l’article 319 du Code pénal. Vérifiez les éventuelles modifications avec un juriste local."
+      ]
+    ],
+    "MA": [
+      [
+        "Constitution • Articles 21 et 22",
+        "Le texte reconnaît le droit à la sécurité et interdit les atteintes à l’intégrité physique ou morale, que leur auteur soit une personne privée ou un agent public. Ces garanties générales coexistent avec l’article 489 du Code pénal. Vérifiez les éventuelles modifications avec un juriste local."
+      ]
+    ],
+    "DZ": [
+      [
+        "Constitution • Article 39",
+        "La Constitution interdit les violences physiques et morales et les atteintes à la dignité. Il s’agit d’une protection générale. Une démarche qui révèle des relations entre personnes de même sexe peut comporter des risques. Vérifiez les éventuelles modifications avec un juriste local."
+      ]
+    ],
+    "CG": [
+      [
+        "Constitution • Articles 13 et 14",
+        "L’incitation à la violence est visée par l’article 13. L’article 14 prévoit des sanctions pour la torture et les traitements cruels, inhumains ou dégradants. Vérifiez les éventuelles modifications avec un juriste local."
+      ]
+    ],
+    "DJ": [
+      [
+        "Constitution • Article 10",
+        "Le texte consacre pour chaque personne les droits à la vie, à la liberté, à la sécurité et au respect de son intégrité. Vérifiez les éventuelles modifications avec un juriste local."
+      ]
+    ],
+    "HT": [
+      [
+        "Constitution • Article 19",
+        "L’État a l’obligation de garantir les droits à la vie, à la santé et au respect de la personne à tous les citoyens sans distinction. Vérifiez les éventuelles modifications avec un juriste local."
+      ]
+    ],
+    "MG": [
+      [
+        "Constitution • Articles 8 et 17",
+        "Ces articles protègent la vie, la dignité et l’intégrité de la personne et interdisent la torture et les traitements cruels, inhumains ou dégradants. Vérifiez les éventuelles modifications avec un juriste local."
+      ]
+    ],
+    "PT": [
+      [
+        "Constitution • Articles 13 et 25",
+        "L’orientation sexuelle est expressément citée dans le principe d’égalité. L’article 25 protège aussi l’intégrité morale et physique. Vérifiez les éventuelles modifications avec un juriste local."
+      ]
+    ],
+    "MX": [
+      [
+        "Constitution • Article 1",
+        "Le principe de non-discrimination vise notamment les préférences sexuelles. Les recours varient selon les faits et l’État fédéré. Vérifiez les éventuelles modifications avec un juriste local."
+      ]
+    ],
+    "BO": [
+      [
+        "Constitution • Articles 14 et 15",
+        "Le texte interdit la discrimination liée à l’orientation sexuelle ou à l’identité de genre et protège l’intégrité physique, psychologique et sexuelle, y compris au sein de la famille. Vérifiez les éventuelles modifications avec un juriste local."
+      ]
+    ],
+    "EC": [
+      [
+        "Constitution • Articles 11 et 35",
+        "L’orientation sexuelle et l’identité de genre figurent dans les motifs de discrimination interdits. Le texte prévoit une attention prioritaire aux victimes de violences sexuelles ou familiales. Vérifiez les éventuelles modifications avec un juriste local."
+      ]
+    ],
+    "BR": [
+      [
+        "Constitution • Article 5",
+        "Le texte affirme l’égalité devant la loi et le droit à la sécurité. Il interdit la torture et les traitements inhumains ou dégradants. Vérifiez les éventuelles modifications avec un juriste local."
+      ]
+    ],
+    "FJ": [
+      [
+        "Constitution • Article 26",
+        "La garantie d’égalité couvre explicitement l’orientation sexuelle, l’identité et l’expression de genre, réelles ou supposées. Vérifiez les éventuelles modifications avec un juriste local."
+      ]
+    ],
+    "NP": [
+      [
+        "Constitution • Articles 12 et 42",
+        "Le texte traite de l’identité de genre dans le certificat de citoyenneté par filiation et mentionne l’inclusion des minorités sexuelles et de genre dans les structures de l’État. Vérifiez les éventuelles modifications avec un juriste local."
+      ]
+    ]
+  },
+  "risks": {
+    "RU": "Les restrictions sur les expressions publiques LGBT+ et la qualification d’« extrémisme » peuvent exposer à des poursuites, notamment pour l’affichage de symboles.",
+    "GE": "Des actes de harcèlement et des agressions contre les personnes LGBT+ et leurs soutiens sont signalés. Soyez particulièrement prudent lors de rassemblements publics.",
+    "TT": "Des agressions après une prise de contact sur des applications de rencontre sont signalées. Des restrictions à l’entrée de personnes étrangères LGBT+ sont également signalées.",
+    "EG": "Des dispositions relatives aux mœurs ou à la débauche ont servi à poursuivre des personnes soupçonnées de relations entre hommes.",
+    "ID": "Le risque pénal varie selon la province, notamment à Aceh et dans le sud de Sumatra. Des dispositions nationales peuvent également être utilisées contre les personnes LGBT+.",
+    "PS": "Dans la bande de Gaza, des dispositions pénales visent les relations sexuelles entre hommes. La situation juridique et les conditions d’accès aux secours varient selon la zone.",
+    "LB": "L’article 534 du Code pénal a été utilisé contre des personnes LGBT+. Des décisions de justice en ont contesté cette application. Il reste prudent de demander un avis local.",
+    "NE": "Human Dignity Trust signale un risque de pénalisation dans une fiche provisoire sur le Code pénal de 2026. Les dispositions exactes restent à confirmer.",
+    "AF": "Les personnes LGBT+ sont exposées à des risques graves de persécution et de sanctions. La confidentialité de vos échanges et la sécurité de votre hébergement sont prioritaires."
+  }
+}

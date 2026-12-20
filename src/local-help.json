@@ -1,0 +1,74 @@
+{
+  "FR": {
+    "calls": [
+      [
+        "SOS homophobie",
+        "01 48 06 42 41"
+      ],
+      [
+        "Aide aux victimes",
+        "116 006"
+      ],
+      [
+        "Enfance en danger",
+        "119"
+      ]
+    ],
+    "links": [
+      "frsos",
+      "frviol",
+      "frchild",
+      "frdef"
+    ]
+  },
+  "CA": {
+    "calls": [
+      [
+        "Interligne (Québec)",
+        "1 888 505 1010"
+      ]
+    ],
+    "links": [
+      "qc"
+    ]
+  },
+  "BE": {
+    "links": [
+      "cpvs",
+      "be"
+    ]
+  },
+  "LU": {
+    "links": [
+      "lu"
+    ]
+  },
+  "CH": {
+    "calls": [
+      [
+        "Aide aux victimes",
+        "142"
+      ]
+    ],
+    "links": [
+      "ch"
+    ]
+  },
+  "US": {
+    "calls": [
+      [
+        "RAINN • Violences sexuelles",
+        "800 656 4673"
+      ]
+    ],
+    "links": [
+      "ushelp"
+    ]
+  },
+  "GB": {
+    "links": [
+      "nhs",
+      "gb2"
+    ]
+  }
+}

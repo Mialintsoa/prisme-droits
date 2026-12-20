@@ -1,0 +1,542 @@
+{
+  "sources": {
+    "declaration": "Universal Declaration of Human Rights",
+    "pact": "International Covenant on Civil and Political Rights",
+    "treaty": "UN • States parties and reservations",
+    "sogi": "UN • Human rights of LGBTI people",
+    "africa": "African Commission • Resolution 275",
+    "europe": "EU • Victims’ Rights Directive",
+    "job": "EU • Employment Equality Directive",
+    "eu112": "European Union • Emergency number 112",
+    "help": "Find A Helpline • Support by country",
+    "children": "Child Helpline International • Youth support",
+    "post": "WHO • HIV prevention after exposure",
+    "contracept": "WHO • Emergency contraception",
+    "nhs": "NHS • Care after sexual assault",
+    "take": "Take It Down • Images taken before age 18",
+    "stop": "StopNCII • Images taken as an adult",
+    "rainbow": "Rainbow Railroad • Help with persecution",
+    "ilga": "ILGA World • Legal database",
+    "hdt": "Human Dignity Trust • Criminalisation map",
+    "gov": "GOV.UK • Emergency information by country",
+    "frurg": "Service Public • Emergencies in France",
+    "frviol": "Service Public • Rape and options for adults",
+    "frdisc": "Service Public • Discrimination",
+    "frsos": "SOS homophobie • Helpline hours",
+    "frchild": "Allô 119 • Children at risk",
+    "frdef": "Defender of Rights • Report discrimination",
+    "be": "Unia • Sexual orientation",
+    "cpvs": "Sexual Assault Centres",
+    "ca": "Government of Canada • LGBTI rights",
+    "qc": "Interligne • LGBT+ support in Quebec",
+    "ch": "Victim support in Switzerland",
+    "lu": "Centre for Equal Treatment",
+    "gb": "Equality Act 2010 • Section 4",
+    "gburg": "GOV.UK • Emergencies",
+    "gb2": "EHRC • Sexual orientation discrimination",
+    "za": "Justice Department • Constitution",
+    "es": "Official Gazette • Law 4/2023",
+    "us": "Supreme Court • Bostock ruling (PDF)",
+    "ushelp": "RAINN • Sexual assault support",
+    "au": "Federal Register • Sex Discrimination Act",
+    "ar": "Law 26,743 • Gender identity",
+    "ph": "Safe Spaces Act • Act 11313",
+    "ru": "GOV.UK • Risks in Russia",
+    "ge": "GOV.UK • Risks in Georgia",
+    "tt": "GOV.UK • Risks in Trinidad and Tobago",
+    "cmcode": "WIPO • Cameroon Penal Code, 2016",
+    "tncode": "Organic Law 2017-58",
+    "de1": "General Equal Treatment Act, § 1",
+    "de2": "Scope, § 2",
+    "uy": "Official Information Centre • Law 17,817",
+    "constitutionCD": "Constitute • 2011 edition",
+    "constitutionCI": "Constitute • 2016 edition",
+    "constitutionSN": "Constitute • 2016 edition",
+    "constitutionMA": "Constitute • 2011 edition",
+    "constitutionDZ": "Constitute • 2020 edition",
+    "constitutionCG": "Constitute • 2015 edition",
+    "constitutionDJ": "Constitute • 2010 edition",
+    "constitutionHT": "Constitute • 2012 edition",
+    "constitutionMG": "Constitute • 2010 edition",
+    "constitutionPT": "Constitute • 2005 edition",
+    "constitutionMX": "Constitute • 2015 edition",
+    "constitutionBO": "Constitute • 2009 edition",
+    "constitutionEC": "Constitute • 2021 edition",
+    "constitutionBR": "Constitute • 2017 edition",
+    "constitutionFJ": "Constitute • 2013 edition",
+    "constitutionNP": "Constitute • 2015 edition"
+  },
+  "guides": [
+    [
+      "Sexual violence",
+      "Rape, assault or any sexual act without consent.",
+      "It was not your fault. Your identity, clothing or relationship can never justify assault. You can withdraw consent at any time.",
+      [
+        [
+          "Get to safety",
+          "If possible, move away and find a safe place. Seek emergency help for danger or serious injury. Ask someone you trust to stay with you."
+        ],
+        [
+          "Seek medical care promptly",
+          "Go to an emergency department or specialist centre, even without visible injuries. You can say “I was sexually assaulted. I need medical care and a quiet place.” Ask who can see the information and whether a report is required."
+        ],
+        [
+          "Ask about HIV, infections and pregnancy",
+          "Ask urgently whether HIV post-exposure prophylaxis is right for you. WHO recommends starting as soon as possible, ideally within 24 hours and no later than 72 hours. Local deadlines may be shorter. Ask about tests and follow-up. If pregnancy is possible, some emergency contraception options may be offered up to 5 days later. Seek care even after these time limits."
+        ],
+        [
+          "Keep your options open",
+          "If you wish, request a forensic exam and medical documentation promptly. If possible, avoid washing or changing clothes beforehand. You can still get help if you already did. Your safety comes first."
+        ],
+        [
+          "Decide what comes next",
+          "An advocate can explain reporting risks and deadlines. If you are under 18, contact a trusted adult outside the situation or a youth helpline."
+        ]
+      ]
+    ],
+    [
+      "Physical violence",
+      "Being hit, injured or attacked because of who you are.",
+      "You can move away from the person hurting you, even if they are a partner, relative or friend.",
+      [
+        [
+          "Leave the danger",
+          "If safe, move to a busy place or a trusted person. Do not confront the attacker to get evidence. Contact emergency services if safe."
+        ],
+        [
+          "Have injuries checked",
+          "Pressure on the neck, a blow to the head, loss of consciousness, trouble breathing or heavy bleeding require urgent medical help even with few visible marks."
+        ],
+        [
+          "Document only if safe",
+          "Ask for a medical report. On a safe device, record dates, events, exact words and willing witnesses. Anti-LGBT+ comments can help establish motive."
+        ],
+        [
+          "Plan a safe place",
+          "If you live together, agree on a code word and meeting place with someone you trust. Take medicines and ID only if this does not delay leaving."
+        ]
+      ]
+    ],
+    [
+      "Harassment",
+      "Insults, threats or intimidation online or in person.",
+      "You do not owe anyone a reply or have to face them alone.",
+      [
+        [
+          "Take threats seriously",
+          "If someone knows your address or threatens to follow you, go somewhere safe and tell a trusted person. Seek emergency help for immediate danger."
+        ],
+        [
+          "Save evidence safely",
+          "Keep dates, profile names and links on a safe device. Some apps notify the sender when a screenshot is taken."
+        ],
+        [
+          "Limit contact",
+          "Report and block the account if that will not provoke retaliation. Check active sessions, location sharing and account recovery on a trusted device."
+        ],
+        [
+          "Find support",
+          "At school or work, ask someone you trust who will see a report and how your identity can be protected before naming anyone."
+        ]
+      ]
+    ],
+    [
+      "Discrimination",
+      "Unfair treatment at work, school or when accessing services.",
+      "Denial of care, housing or employment because of sexual orientation or gender identity may give rise to legal remedies depending on the country.",
+      [
+        [
+          "Identify the decision",
+          "Note the date, request, response and words used. If safe, ask for written reasons."
+        ],
+        [
+          "Keep supporting records",
+          "Save emails, listings, rules and contact information for consenting witnesses. Check the law before recording others."
+        ],
+        [
+          "Get advice early",
+          "An organisation, union, rights body or lawyer can explain relevant laws and deadlines. Mention any concerns about retaliation or being outed."
+        ]
+      ]
+    ],
+    [
+      "Blackmail and outing",
+      "Threats to reveal your identity or share intimate images.",
+      "You decide when to share your orientation or identity. Take threats seriously.",
+      [
+        [
+          "Reduce the risk",
+          "Avoid paying, sending more images or attending a forced meeting. Alert someone safe, especially if you could lose your housing."
+        ],
+        [
+          "Keep the threats",
+          "If safe, keep usernames, threats and links. Never copy or forward sexual images of minors. Secure your accounts on a trusted device."
+        ],
+        [
+          "Limit distribution",
+          "Report posts. For intimate images already on your device, Take It Down can help if you were under 18 when they were made. For images of you as an adult, see StopNCII. These services only cover participating platforms. They cannot guarantee full removal. Never download an image to use these tools."
+        ]
+      ]
+    ],
+    [
+      "Family rejection",
+      "Being forced out, family pressure or unsafe housing.",
+      "You can ask for shelter and support without having to defend your identity to your family.",
+      [
+        [
+          "Find shelter today",
+          "Contact someone reliable or a shelter. If your phone is monitored, try using a different device."
+        ],
+        [
+          "Leave safely",
+          "Only if safe, take ID, medication, money, a charger and key numbers. Avoid sharing your destination with anyone threatening you."
+        ],
+        [
+          "If you are under 18",
+          "Talk to a safe adult outside the home, such as a school nurse. A youth helpline can direct you to child protection services."
+        ],
+        [
+          "If you face persecution",
+          "A specialist organisation can discuss protection options. Rainbow Railroad considers individual requests but cannot guarantee assistance or evacuation."
+        ]
+      ]
+    ],
+    [
+      "Digital safety",
+      "Monitored phone, compromised accounts or online dating.",
+      "If someone controls your phone, changing settings could alert them. First find a safe way to ask for advice.",
+      [
+        [
+          "Review access",
+          "On a trusted device, check active sessions, shared albums, location and recovery options. If safe, change passwords and turn on two-step verification."
+        ],
+        [
+          "Watch for traces",
+          "Notifications, calls, files and synced tabs can reveal your actions. Private browsing and quick exit cannot hide all activity."
+        ],
+        [
+          "Plan a first meeting",
+          "Choose a public place, arrange your own trip home and set a check-in time with a trusted friend. You can leave at any time. The attacker is responsible for any assault."
+        ]
+      ]
+    ],
+    [
+      "Helping someone",
+      "Listen and offer support with the next steps.",
+      "“I believe you. It’s not your fault. What do you need right now?” These words can start a conversation.",
+      [
+        [
+          "Listen without interrogating",
+          "Let them decide what to share. Ask before touching them or calling someone. Respect their name and pronouns."
+        ],
+        [
+          "Offer practical help",
+          "Offer to find medical care, pick them up or stay with them. Seek immediate help in a life-threatening situation."
+        ],
+        [
+          "Respect privacy",
+          "Do not disclose their identity or orientation. Avoid promising absolute secrecy if safeguarding or reporting duties may apply, particularly when a child is at risk."
+        ],
+        [
+          "Stay available",
+          "Agree on a safe channel and time to check in. Let the person set the pace."
+        ]
+      ]
+    ],
+    [
+      "Fake images and AI",
+      "Intimate deepfakes, fake accounts or impersonation.",
+      "A fabricated image can cause real harm. You can seek help without having to prove it is fake.",
+      [
+        [
+          "Avoid further sharing",
+          "Do not forward content to have it checked. If safe, record the post link, account, date and threats. Never download sexual material depicting a minor."
+        ],
+        [
+          "Request removal",
+          "Report impersonation or a non-consensual intimate image to the platform and mention any use of AI. Keep the report number. Blocking services have different criteria based on age and image type."
+        ],
+        [
+          "Protect your contacts",
+          "If a voice or video call requests money, check through a known channel first. Agree privately on a way to verify future requests."
+        ]
+      ]
+    ],
+    [
+      "Unsafe dates",
+      "Entrapment, pressure, threats or suspected spiking.",
+      "Agreeing to a date does not commit you to anything. You can leave, even if you arranged it.",
+      [
+        [
+          "Get near other people",
+          "If plans change suddenly or you feel unsafe, move somewhere busy. Ask staff to call a trusted person or safe emergency help. Avoid leaving with anyone you fear."
+        ],
+        [
+          "If you feel unusually unwell",
+          "Sudden confusion, unusual sleepiness, memory gaps or suspected spiking require urgent care. Avoid driving or being alone. Tell medical staff promptly because some substances leave the body quickly."
+        ],
+        [
+          "After entrapment",
+          "If a sexual assault may have happened, seek medical care immediately. If safe, note the profile, date and threats. Consider the risk of revealing your identity before reporting the profile."
+        ]
+      ]
+    ]
+  ],
+  "texts": [
+    [
+      "Universal Declaration of Human Rights",
+      "Articles 1, 2, 3, 5, 7 and 12 affirm everyone’s dignity, equality, security, privacy and freedom from cruel treatment. The Declaration is a reference text without its own complaint procedure."
+    ],
+    [
+      "International Covenant on Civil and Political Rights",
+      "Articles 2, 7, 17 and 26 require states parties to secure these rights, protect privacy and equality before the law, prohibit cruel treatment and provide an effective remedy. Reservations and procedures vary."
+    ],
+    [
+      "Africa • Resolution 275",
+      "In 2014 the African Commission on Human and Peoples’ Rights condemned assaults, rape and other violence based on actual or perceived sexual orientation or gender identity. It calls on states to investigate and prosecute. It does not create a national criminal procedure."
+    ],
+    [
+      "European Union • Victims’ rights",
+      "Directive 2012/29/EU provides for non-discriminatory treatment, support services and assessment of protection needs. See articles 8 and 22 and check national rules and scope."
+    ],
+    [
+      "European Union • Equality at work",
+      "Directive 2000/78/EC prohibits sexual orientation discrimination in employment and vocational training. Articles 1 to 3 describe its scope. Procedures depend on national law."
+    ]
+  ],
+  "faq": [
+    [
+      "Do I need to report an assault to get care?",
+      "Seek care promptly. Ask the medical service what is confidential, what is optional and when they must make a report. Rules depend on your age and location."
+    ],
+    [
+      "What if disclosing my identity puts me at risk?",
+      "Start with the immediate need, such as “I’m not safe at home.” Ask a trusted organisation or legal adviser how they will use personal information. Choose a device the person threatening you cannot access."
+    ],
+    [
+      "How can I get help if I’m under 18?",
+      "Speak with a trusted adult who is not involved. You can ask a youth helpline what they can keep confidential. Tell them promptly if home is unsafe."
+    ],
+    [
+      "How does quick exit work?",
+      "Quick exit or Esc replaces this page with a neutral clock and clears your selections. Your browser history, network activity, installed icon and offline files may still be visible."
+    ],
+    [
+      "Can this replace legal advice?",
+      "No. Laws, deadlines and enforcement change. A local legal adviser can verify your options before you take action."
+    ]
+  ],
+  "laws": {
+    "FR": [
+      [
+        "Rape and sexual assault",
+        "Articles 222-22 onwards of the Penal Code protect consent. Silence or lack of reaction alone does not establish consent. Rape can occur in a relationship. A hospital can provide care and document injuries."
+      ],
+      [
+        "Discrimination",
+        "Articles 225-1 and 225-2 cover sexual orientation and gender identity. Refusing a job or service on these grounds may be a criminal offence. The Defender of Rights can advise you."
+      ]
+    ],
+    "BE": [
+      [
+        "Anti-discrimination Act of 10 May 2007",
+        "Sexual orientation is protected. If you are denied a job, housing or a service, Unia can help identify the right organisation for your region."
+      ],
+      [
+        "After sexual violence",
+        "Specialist centres bring medical and support services together. Check the directory to find the nearest centre."
+      ]
+    ],
+    "CH": [
+      [
+        "Victim Support Act",
+        "If an offence in Switzerland directly harmed your physical, sexual or mental well-being, you can request free confidential advice. A support centre can explain your legal options."
+      ]
+    ],
+    "CA": [
+      [
+        "Equality and human rights",
+        "The Canadian Human Rights Act prohibits discrimination based on sexual orientation, gender identity or expression in federally regulated areas. For many jobs, services and housing matters, contact the provincial or territorial commission."
+      ]
+    ],
+    "LU": [
+      [
+        "Law of 28 November 2006",
+        "The Centre for Equal Treatment provides information on discrimination, including on grounds of sexual orientation. You can contact it to discuss your options."
+      ]
+    ],
+    "GB": [
+      [
+        "Great Britain • Equality Act 2010",
+        "In England, Scotland and Wales, section 4 lists sexual orientation and gender reassignment among protected characteristics. Northern Ireland has different rules."
+      ]
+    ],
+    "ES": [
+      [
+        "Law 4/2023",
+        "Title III sets out measures to protect LGBTI people from discrimination and violence, including protection and support for victims."
+      ]
+    ],
+    "ZA": [
+      [
+        "Constitution • Section 9",
+        "The Constitution explicitly prohibits unfair discrimination on grounds of sexual orientation by the state or private individuals. Section 12 also protects against violence."
+      ]
+    ],
+    "AU": [
+      [
+        "Sex Discrimination Act 1984",
+        "Federal law covers sexual orientation, gender identity and intersex status in areas such as employment and services. Exceptions apply. See sections 5A to 5C."
+      ]
+    ],
+    "AR": [
+      [
+        "Law 26,743 • Gender identity",
+        "Articles 1 and 12 recognise the right to respect for gender identity, including use of your chosen first name on request, even if your ID shows another name."
+      ]
+    ],
+    "US": [
+      [
+        "Employment • Bostock ruling, 2020",
+        "The Supreme Court held that an employer covered by Title VII of the Civil Rights Act violates it by firing someone simply for being gay or transgender. Other protections vary by state."
+      ]
+    ],
+    "PH": [
+      [
+        "Safe Spaces Act • Act 11313",
+        "Section 11 covers certain homophobic and transphobic slurs in public. The law also covers online and workplace sexual harassment."
+      ]
+    ],
+    "CM": [
+      [
+        "Rape • Article 296 of the Penal Code",
+        "The law punishes the use of physical or psychological violence to force a person to have sexual relations. Get confidential advice about the risks of reporting under article 347-1."
+      ]
+    ],
+    "TN": [
+      [
+        "Rape • Article 227 of the Penal Code",
+        "As amended in 2017, this article covers sexual penetration without consent of a female or male person. Consider risks under article 230 before identifying yourself."
+      ]
+    ],
+    "DE": [
+      [
+        "Equal treatment • AGG, §§ 1 and 2",
+        "The law protects against discrimination based on sexual identity. Conditions apply to recruitment, pay, training and other employment matters."
+      ]
+    ],
+    "UY": [
+      [
+        "Law 17,817 • Article 2",
+        "The definition of discrimination includes physical and psychological violence based on sexual orientation or identity that impairs the equal exercise of rights."
+      ]
+    ],
+    "CD": [
+      [
+        "Constitution • Articles 15 and 16",
+        "Public authorities must work to eliminate sexual violence. The text also protects everyone’s physical integrity. Check for amendments with a local legal adviser."
+      ]
+    ],
+    "CI": [
+      [
+        "Constitution • Article 5",
+        "Physical violence, cruel, degrading or humiliating treatment and other attacks on human dignity are prohibited. Check for amendments with a local legal adviser."
+      ]
+    ],
+    "SN": [
+      [
+        "Constitution • Article 7",
+        "The state must protect each person’s safety and bodily integrity. The risks under article 319 of the Penal Code still apply. Check for amendments with a local legal adviser."
+      ]
+    ],
+    "MA": [
+      [
+        "Constitution • Articles 21 and 22",
+        "The text protects safety and physical and moral integrity against harm by public or private actors. Article 489 of the Penal Code still applies. Check for amendments with a local legal adviser."
+      ]
+    ],
+    "DZ": [
+      [
+        "Constitution • Article 39",
+        "Physical and psychological violence and attacks on dignity are prohibited. Disclosing same-sex relations can still involve risks. Check for amendments with a local legal adviser."
+      ]
+    ],
+    "CG": [
+      [
+        "Constitution • Articles 13 and 14",
+        "These provisions address incitement to violence and provide for punishment of torture and cruel, inhuman or degrading treatment. Check for amendments with a local legal adviser."
+      ]
+    ],
+    "DJ": [
+      [
+        "Constitution • Article 10",
+        "Everyone has the right to life, liberty, security and personal integrity. Check for amendments with a local legal adviser."
+      ]
+    ],
+    "HT": [
+      [
+        "Constitution • Article 19",
+        "The state must guarantee life, health and respect for every citizen without distinction. Check for amendments with a local legal adviser."
+      ]
+    ],
+    "MG": [
+      [
+        "Constitution • Articles 8 and 17",
+        "These provisions protect life, dignity and personal integrity, and prohibit torture and cruel, inhuman or degrading treatment. Check for amendments with a local legal adviser."
+      ]
+    ],
+    "PT": [
+      [
+        "Constitution • Articles 13 and 25",
+        "The equality principle explicitly mentions sexual orientation. Article 25 protects moral and physical integrity. Check for amendments with a local legal adviser."
+      ]
+    ],
+    "MX": [
+      [
+        "Constitution • Article 1",
+        "The ban on discrimination includes sexual preferences. Legal options vary with the facts and the state. Check for amendments with a local legal adviser."
+      ]
+    ],
+    "BO": [
+      [
+        "Constitution • Articles 14 and 15",
+        "The text prohibits discrimination based on sexual orientation and gender identity and protects physical, mental and sexual integrity, including within the family. Check for amendments with a local legal adviser."
+      ]
+    ],
+    "EC": [
+      [
+        "Constitution • Articles 11 and 35",
+        "Discrimination on grounds of sexual orientation and gender identity is prohibited. Survivors of sexual or domestic violence are entitled to priority care. Check for amendments with a local legal adviser."
+      ]
+    ],
+    "BR": [
+      [
+        "Constitution • Article 5",
+        "The text guarantees equality before the law and security and prohibits torture and inhuman or degrading treatment. Check for amendments with a local legal adviser."
+      ]
+    ],
+    "FJ": [
+      [
+        "Constitution • Article 26",
+        "Equality protections explicitly include actual or perceived sexual orientation, gender identity and expression. Check for amendments with a local legal adviser."
+      ]
+    ],
+    "NP": [
+      [
+        "Constitution • Articles 12 and 42",
+        "The text addresses gender identity on citizenship certificates by descent and inclusion of sexual and gender minorities in state institutions. Check for amendments with a local legal adviser."
+      ]
+    ]
+  },
+  "risks": {
+    "RU": "Restrictions on public LGBT+ expression and “extremism” laws can lead to prosecution, including for displaying symbols.",
+    "GE": "Harassment and attacks have been reported against LGBT+ people and allies. Take particular care at public gatherings.",
+    "TT": "Attacks have been reported after contacts on dating apps. Entry restrictions for LGBT+ foreign nationals have also been reported.",
+    "EG": "Public morality and debauchery laws have been used to prosecute people suspected of sex between men.",
+    "ID": "Criminal penalties vary by province, notably in Aceh and South Sumatra. National laws can also be used against LGBT+ people.",
+    "PS": "In Gaza, some laws target sexual relations between men. Local laws and access to emergency services vary by area.",
+    "LB": "Article 534 of the Penal Code has been used against LGBT+ people. Some courts have challenged this application. Seek confidential local advice.",
+    "NE": "Human Dignity Trust reports a risk of criminalisation in a preliminary profile of the 2026 Penal Code. The exact provisions need confirmation.",
+    "AF": "LGBT+ people face serious persecution and punishment. Prioritise safe shelter and confidential communication."
+  }
+}
