@@ -1,6 +1,10 @@
 "use strict";
 const $=s=>document.querySelector(s);
 const icons={
+ user:'<circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/>',
+ bookmark:'<path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4z"/>',
+ eye:'<path d="M2 12Q12-3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3"/>',
+ eyeOff:'<path d="M2 2l20 20M4 6q-1 1-2 6 6 10 15 6M8 5q9-4 14 7l-2 3"/>',
  globe:'<circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20"/>',
  phone:'<path d="M6.3 2.5h-2A2.2 2.2 0 0 0 2 5C3 14 10 21 19 22a2.2 2.2 0 0 0 2.5-2.3v-2.2a2 2 0 0 0-1.4-1.9l-3.5-1.1a2 2 0 0 0-2 .5L13 16.5a16.8 16.8 0 0 1-5.5-5.6l1.6-1.5a2 2 0 0 0 .5-2L8.2 3.8A2 2 0 0 0 6.3 2.5Z"/>',
  lock:'<rect x="4.8" y="10" width="14.4" height="11" rx="2.4"/><path d="M7.6 10V7a4.4 4.4 0 1 1 8.8 0v3M12 14.4v2.2"/>',
@@ -69,8 +73,9 @@ function render(){
    <a href="#top" class="active">${ui.home}</a>
    ${openButton('rights',ui.rights,'navItem')}<a href="#guides">${ui.guides}</a>
    ${openButton('help',ui.help,'navItem')}
+   ${accountButton(true)}
   </nav>
-  <div class="rightbar">${languages()}${leaveBtn(true)}<button id="menu" class="iconbtn" aria-label="${ui.menu}" aria-controls="mainnav" aria-expanded="false">${icon('menu')}</button></div>
+  <div class="rightbar">${languages()}${accountButton()}${leaveBtn(true)}<button id="menu" class="iconbtn" aria-label="${ui.menu}" aria-controls="mainnav" aria-expanded="false">${icon('menu')}</button></div>
  </div></header>
  <main id="top" tabindex="-1">
  <section class="hero">
@@ -159,9 +164,10 @@ function urgent(c){
  next('guide0',ui.after,'heart')+next('cards',ui.cards,'chatIcon')+(!c?refs(['help','children']):aid(c))+small(ui.trace);
 }
 function view(key){
+ if(key==="account")return accountView();
  if(key.startsWith('guide')){
   const i=Number(key.slice(5)),g=rules.guides[i],[head,,intro,steps]=t.guides[i];
-  return '<div class="'+g.theme+'">'+illustration(g.icon)+title(head)+'<p>'+intro+'</p>'+urgentBtn()+steps.map(x=>section(...x)).join('')+actions(rightsBtn(),helpBtn())+next('plan',ui.plan,'lock')+'<h3>'+ui.more+'</h3>'+refs(g.refs)+'</div>';
+  return '<div class="'+g.theme+'">'+'<div class="guide-head">'+illustration(g.icon)+bookmarkButton(i)+'</div>'+title(head)+'<p>'+intro+'</p>'+urgentBtn()+steps.map(x=>section(...x)).join('')+actions(rightsBtn(),helpBtn())+next('plan',ui.plan,'lock')+'<h3>'+ui.more+'</h3>'+refs(g.refs)+'</div>';
  }
  switch(key){
  case 'pick':return title(ui.changeTitle)+choices();
@@ -176,7 +182,7 @@ function view(key){
  case 'offline':return title(ui.deviceTools)+note(ui.device,'warn')+(matchMedia('(display-mode: standalone)').matches?'<p>'+ui.installed+'</p>':section(ui.install,ui.installHow)+(pendingInstall?'<button class="btn primary" id="install">'+ui.install+'</button>':''))+
  section(ui.offline,ui.offlineP)+'<div id="offline-control" aria-live="polite"></div>'+small(ui.date);
  case 'about':return title(ui.about)+'<p>'+ui.aboutP+'</p>'+note(ui.date)+section(ui.laws,ui.aboutLaw)+refs(['ilga','hdt','sogi','treaty','africa','europe','job'])+section(ui.support,ui.aboutHelp)+refs(['gov','eu112','help','children'])+'<h3>'+ui.medical+'</h3>'+refs(['post','contracept','nhs'])+small('© Crown copyright · '+url('Open Government Licence v3.0','https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/')+'.')+openButton('privacy',ui.privacy);
- case 'privacy':return title(ui.privacy)+'<p>'+ui.privacyP+'</p>'+section(ui.exit,t.faq[3][1])+section(ui.shared,ui.sharedP)+section(ui.third,ui.thirdP)+next('offline',ui.offline,'screenIcon')+next('guide6',t.guides[6][0],'lock');
+ case 'privacy':return title(ui.privacy)+'<p>'+ui.privacyP+'</p>'+section(ui.account,ui.accountPrivacy)+'<p>'+ui.sessionPrivacy+'</p>'+section(ui.exit,t.faq[3][1])+section(ui.shared,ui.sharedP)+section(ui.third,ui.thirdP)+next('offline',ui.offline,'screenIcon')+next('guide6',t.guides[6][0],'lock');
  }
 }
 function draw(restore=false){
@@ -200,7 +206,7 @@ function present(key,el){
  trail.push({key});draw();
 }
 function leave(){
- exited=true;document.title='◷';
+ exited=true;signOut();body.replaceChildren();document.title='◷';
  document.querySelectorAll('link[rel="icon"],link[rel="apple-touch-icon"]').forEach(el=>el.remove());
  if(panel.open)panel.close();
  trail=[];country='';phrase=1;checked.clear();opener=null;
@@ -241,6 +247,7 @@ document.addEventListener('click',async e=>{
   el.setAttribute('aria-expanded',String(expanded));renderGuides();
   if(expanded)$('#query').focus();else $('#guides').scrollIntoView();
  }
+ if(el.dataset.open==='account')return openAccount(el);
  if(el.dataset.open)present(el.dataset.open,el);
  if(el.dataset.select){
   country=el.dataset.select;const entry=trail.at(-1);
@@ -269,7 +276,7 @@ panel.addEventListener('click',e=>{
 });
 panel.addEventListener('close',()=>{
  if(exited||panel.open)return;
- body.replaceChildren();trail=[];
+ resetAccountView();body.replaceChildren();trail=[];
  (opener?.offsetWidth?opener:$('#menu').offsetWidth?$('#menu'):$('header select')).focus({preventScroll:true});
 });
 document.addEventListener('keydown',e=>{if(!exited&&e.key==='Escape'){e.preventDefault();leave()}},true);
@@ -318,3 +325,4 @@ async function toggleOffline(mode){
 icons.chatIcon='<path d="M5 18H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H10l-5 4v-4ZM7 8h10M7 13h6"/>';
 icons.screenIcon='<rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M11 18h2"/>';
 render();
+startAccount();

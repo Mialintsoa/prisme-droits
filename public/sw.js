@@ -1,7 +1,7 @@
 'use strict';
 // Registered only by an explicit opt-in. Never cache navigation history or user input.
-const NAME = 'prisme-11cba98afc6a86c6';
-const FILES = ["./data.js","./app.js","./style.css","./index.html","./manifest.webmanifest","./assets/app-192.png","./assets/app-512.png","./assets/ensemble.webp","./assets/prisme.svg","./assets/sans.woff2"];
+const NAME = 'prisme-00e413e3fbed9b1e';
+const FILES = ["./data.js","./account.js","./app.js","./style.css","./index.html","./manifest.webmanifest","./assets/app-192.png","./assets/app-512.png","./assets/ensemble.webp","./assets/prisme.svg","./assets/sans.woff2"];
 const HOME = new URL('./', self.registration.scope).href;
 const allow = new Set(FILES.map(path=>new URL(path,HOME).href));
 self.addEventListener('install', event=>{

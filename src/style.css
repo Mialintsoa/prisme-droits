@@ -292,3 +292,62 @@ body:has(dialog[open]){overscroll-behavior:none}
 }
 @media(max-width:380px){.brand{font-size:1.36rem}.brand img{width:25px}.bar .leave i{display:none}#menu{width:27px}.bar .leave{font-size:.82rem}.panelbody{padding-inline:14px}.rightbar{gap:5px}}
 @media(max-width:340px){.bar .leave{padding:9px}.panelbar .leave i{display:none}.cardgrid{grid-template-columns:1fr}}
+
+/* Optional personal space */
+.account-btn,.favorite,.who,.auth-help,.guide-head,.login-links,.account-settings,#signout{display:flex;align-items:center;gap:8px}
+.account-btn,.favorite{border-radius:100px;background:var(--pale);color:#194ecb;min-height:43px;font-weight:700;font-size:.94rem;justify-content:center;padding:9px 15px;white-space:nowrap}
+.account-btn:hover,.favorite:hover{background:#dfecff;color:#123ca4}
+.account-btn.connected i,.favorite[aria-pressed=true] i{position:relative}
+.account-btn.connected i:after{content:'';position:absolute;bottom:-2px;right:-4px;width:8px;height:8px;border-radius:50%;background:#00815e;border:2px solid white}
+.account-btn.in-menu{display:none}
+.guide-head,.who,.login-links,.account-settings{justify-content:space-between;flex-wrap:wrap}
+.guide-head{align-items:flex-start}
+.favorite{font-size:.89rem;white-space:normal}
+.favorite[aria-pressed=true] svg{fill:currentColor}
+.save-area{max-width:72%;margin-bottom:12px}
+.auth{max-width:452px;margin:auto;padding:2px 0}
+.auth .section-icon{width:48px;height:48px;border-radius:15px;font-size:1.1rem}
+.auth h2{font-size:1.85rem}
+.auth form{margin-top:20px}
+.auth label{display:block;font-size:.95rem;font-weight:710;margin:14px 0 6px}
+.auth input:not([type=hidden]){width:100%;padding:11px 14px;min-height:49px;background:white;border:1.5px solid #a9bbd5;border-radius:12px;font-size:1rem}
+.auth input:focus{outline:3px solid #d7e6ff;outline-offset:0;border-color:var(--blue)}
+.auth form .meta{margin:6px 0 10px;font-size:.85rem}
+.secret-input{position:relative}
+.auth .secret-input input:not([type=hidden]){padding-right:50px}
+.secret-input button{display:grid;place-items:center;position:absolute;top:0;bottom:0;right:0;width:48px;color:var(--dim);border-radius:12px}
+.auth .btn{width:100%;margin-top:21px}
+.auth .danger:hover{background:#fce5e7;color:#881733}
+.auth button:disabled,.favorite:disabled{opacity:.7;cursor:wait}
+.auth .alternate,.login-links,.who{margin-top:15px}
+.login-links,.account-settings{column-gap:12px;row-gap:2px;font-size:.95rem}
+.auth-help,.account-settings{border-top:1px solid var(--line);margin-top:21px;padding-top:17px}
+.auth-help{gap:11px;align-items:flex-start;font-size:.92rem;color:var(--dim)}
+.auth-help .meta{margin:0}
+.auth-help i{margin-top:2px;color:var(--blue)}
+.who strong{color:#154bbd;font-size:1.13rem;max-width:100%}
+#recovery-key{display:block;user-select:all;font-size:1rem;line-height:1.6;margin-top:9px;overflow-wrap:anywhere}
+.remove-account,.auth [role=alert],#save-error{color:#a1233a}
+.auth [role=alert]:not(:empty),#save-error:not(:empty){display:block;font-size:.94rem;margin-top:10px}
+@media(min-width:1091px) and (max-width:1390px){
+ .wrap.bar{width:90%;gap:12px}.bar nav{gap:1.45vw}.rightbar{gap:10px}.bar kbd{display:none}
+}
+@media(min-width:1091px) and (max-width:1190px){
+ .wrap.bar{width:94%}.bar nav{font-size:.91rem}.bar .brand{font-size:1.65rem}.account-btn{padding:8px 11px;font-size:.9rem}
+}
+@media(max-width:1090px){.account-btn.in-menu{display:flex;border-radius:0;background:none;justify-content:flex-start;padding:15px 0}}
+@media(max-width:620px){
+ .rightbar .account-btn{width:38px;min-height:38px;padding:0}.rightbar .account-btn span{display:none}
+ .auth h2{font-size:1.57rem}.login-links{font-size:.9rem}
+}
+@media(max-width:445px){.bar .leave i{display:none}.rightbar{gap:5px}.bar .brand{font-size:1.36rem}.bar .brand img{width:25px}}
+@media(max-width:380px){.rightbar .account-btn{width:32px;min-height:34px}.rightbar{gap:3px}.bar .brand{font-size:1.27rem;gap:3px}}
+@media(max-width:355px){.bar .brand img{display:none}.bar .leave{padding:9px 8px}.bar .brand{font-size:1.19rem}.bar .langs{min-width:35px}}
+
+@media(min-width:1290px) and (max-width:1390px){.wrap.bar{width:86%}}
+@media(min-width:700px) and (max-height:795px){
+ .auth .section-icon{width:40px;height:40px;margin-bottom:9px}
+ .auth form{margin-top:10px}.auth label{margin:10px 0 4px}
+ .auth-help{margin-top:12px;padding-top:12px}.auth-help .meta{display:inline}
+ .auth-help .textlink{margin-left:6px}.auth .login-links{margin-top:8px}
+}

@@ -1,4 +1,4 @@
-"""Generate Prisme with Python 3.10+ and its standard library. No runtime API."""
+"""Generate Prisme with Python 3.10+ and its standard library. The optional account API is deployed separately."""
 import json, shutil, re, hashlib
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -72,7 +72,7 @@ def build():
         if 'calls' in h:h['calls']=[[phone_names.get(k,k),v] for k,v in h['calls']]
     data=dict(lang=lang,regions=regions,local=local,rules=rules)
     code='const DB='+compact(data)+';\n'
-    files={'data.js':code,'app.js':read(SRC/'app.js'),'style.css':read(SRC/'style.css'),
+    files={'data.js':code,'account.js':read(SRC/'account.js'),'app.js':read(SRC/'app.js'),'style.css':read(SRC/'style.css'),
            'index.html':read(SRC/'index.html'),'manifest.webmanifest':read(SRC/'manifest.webmanifest')}
     assets=sorted((SRC/'assets').iterdir())
     check(all(p.is_file() and not p.is_symlink() for p in assets),'Unexpected asset')

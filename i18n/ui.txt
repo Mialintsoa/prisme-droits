@@ -15,7 +15,7 @@ intro|Découvrez les droits des personnes LGBT+ et trouvez de l’aide face aux 
 alt|Quatre personnes réunies devant un drapeau arc-en-ciel.|Four people standing together in front of a rainbow flag.|Cuatro personas juntas frente a una bandera arcoíris.
 mine|Mes droits par pays|Rights by country|Derechos por país
 urgent|Aide urgente|Urgent help|Ayuda urgente
-noAccount|Sans inscription|No sign-up|Sin registro
+noAccount|Accès sans compte|No account required|Acceso sin cuenta
 noGeo|Sans géolocalisation|No location tracking|Sin geolocalización
 situation|Quelle est votre situation ?|What’s happening?|¿Qué está pasando?
 all|Tous les guides|All guides|Todas las guías
@@ -131,3 +131,51 @@ fire|Pompiers|Fire service|Bomberos
 amob|Ambulance (mobile)|Ambulance (mobile)|Ambulancia (móvil)
 pmob|Police (mobile)|Police (mobile)|Policía (móvil)
 town|Police en ville|Urban police|Policía urbana
+
+# Comptes facultatifs
+login|Connexion|Sign in|Iniciar sesión
+account|Mon compte|My account|Mi cuenta
+signIn|Se connecter|Sign in|Iniciar sesión
+register|Créer un compte|Create account|Crear una cuenta
+forgot|Mot de passe oublié ?|Forgot your password?|¿Olvidaste tu contraseña?
+recover|Réinitialiser le mot de passe|Reset password|Restablecer contraseña
+changePass|Changer le mot de passe|Change password|Cambiar contraseña
+loginP|Connectez-vous pour retrouver vos guides favoris. L’aide et les informations restent accessibles sans compte.|Sign in to find your saved guides. Help and information are always available without an account.|Inicia sesión para ver tus guías favoritas. La ayuda y la información siempre están disponibles sin cuenta.
+registerP|Choisissez un pseudonyme inédit, sans lien avec votre identité. Aucune adresse e-mail n’est nécessaire.|Choose a new username unrelated to your identity. No email address is needed.|Elige un seudónimo nuevo que no revele tu identidad. No necesitas correo electrónico.
+username|Pseudonyme|Username|Seudónimo
+nameHint|3 à 30 caractères. Lettres de A à Z, chiffres, point, tiret ou tiret bas.|3 to 30 characters. Use A–Z, numbers, dots, hyphens or underscores.|De 3 a 30 caracteres. Usa letras de la A a la Z, números, puntos, guiones o guiones bajos.
+password|Mot de passe|Password|Contraseña
+oldPass|Mot de passe actuel|Current password|Contraseña actual
+newPass|Nouveau mot de passe|New password|Nueva contraseña
+passHint|15 à 128 caractères. Utilisez une phrase unique à ce compte.|15 to 128 characters. Use a passphrase unique to this account.|De 15 a 128 caracteres. Usa una frase exclusiva para esta cuenta.
+retype|Confirmer le mot de passe|Confirm password|Confirmar contraseña
+passMismatch|Les mots de passe ne correspondent pas.|The passwords do not match.|Las contraseñas no coinciden.
+showPass|Afficher le mot de passe|Show password|Mostrar contraseña
+hidePass|Masquer le mot de passe|Hide password|Ocultar contraseña
+codeTitle|Code de récupération|Recovery code|Código de recuperación
+codeP|Conservez votre pseudonyme et ce code en lieu sûr, séparément de votre mot de passe. Ce code s’affiche une seule fois. Toute personne qui possède les deux pourra accéder au compte.|Keep your username and this code somewhere safe, separate from your password. This code appears only once. Anyone with both can access the account.|Guarda tu seudónimo y este código en un lugar seguro, separados de tu contraseña. El código solo se muestra una vez. Cualquier persona que tenga ambos podrá acceder a la cuenta.
+codeDone|Voir mon compte|Go to my account|Ver mi cuenta
+recoverP|Saisissez le code reçu à la création du compte ou lors du dernier changement de mot de passe. Sans ce code ni le mot de passe, le compte ne peut pas être récupéré.|Enter the code from registration or your last password change. Without either this code or your password, the account cannot be recovered.|Escribe el código que recibiste al registrarte o al cambiar tu contraseña por última vez. Sin el código ni la contraseña, no podrás recuperar la cuenta.
+changeP|Un nouveau code de récupération remplacera l’ancien.|A new recovery code will replace your current one.|Un código de recuperación nuevo sustituirá al anterior.
+logout|Se déconnecter|Sign out|Cerrar sesión
+loggedOut|Vous êtes déconnecté·e de cet onglet.|Signed out of this tab.|Se ha cerrado la sesión en esta pestaña.
+deleteAccount|Supprimer mon compte|Delete my account|Eliminar mi cuenta
+deleteP|Votre compte et tous vos favoris seront supprimés définitivement. Confirmez avec votre mot de passe.|Your account and all saved guides will be permanently deleted. Enter your password to confirm.|Se eliminarán definitivamente tu cuenta y todas tus guías favoritas. Introduce tu contraseña para confirmar.
+deleted|Votre compte a été supprimé.|Your account has been deleted.|Se ha eliminado tu cuenta.
+cancel|Annuler|Cancel|Cancelar
+sessionP|Session de 30 minutes. Une nouvelle connexion remplace la précédente.|Sessions last 30 minutes. Signing in again ends the previous session.|La sesión dura 30 minutos. Si vuelves a iniciar sesión, se cerrará la anterior.
+savedGuides|Mes guides favoris|Saved guides|Mis guías favoritas
+saveGuide|Ajouter aux favoris|Save guide|Guardar en favoritos
+unsaveGuide|Retirer des favoris|Remove from saved guides|Quitar de favoritos
+noSaved|Ouvrez un guide et choisissez « Ajouter aux favoris » pour le retrouver ici.|Open a guide and choose “Save guide” to find it here.|Abre una guía y elige «Guardar en favoritos» para verla aquí.
+browseGuides|Voir les guides|Browse guides|Ver guías
+accountPrivacy|Le compte est facultatif. Prisme conserve sur le serveur votre pseudonyme, des empreintes de sécurité et les favoris que vous ajoutez. Les favoris peuvent révéler une situation sensible. Vous pouvez les retirer ou supprimer le compte à tout moment.|Accounts are optional. Prisme stores your username, security hashes and guides you explicitly save on the server. Saved guides may reveal sensitive circumstances. You can remove them or delete your account at any time.|La cuenta es opcional. Prisme guarda en el servidor tu seudónimo, huellas de seguridad y las guías que guardes como favoritas. Los favoritos pueden revelar situaciones delicadas. Puedes quitarlos o eliminar tu cuenta en cualquier momento.
+sessionPrivacy|La connexion utilise un cookie de session et une clé temporaire dans l’onglet. La sortie rapide efface cette clé, même hors ligne. Sur un appareil partagé, évitez d’enregistrer vos identifiants dans le navigateur.|Sign-in uses a session cookie and a temporary key in this tab. Quick exit clears the key even offline. On a shared device, avoid saving credentials in the browser.|La sesión utiliza una cookie y una clave temporal en esta pestaña. La salida rápida borra la clave incluso sin conexión. En un dispositivo compartido, evita guardar las credenciales en el navegador.
+authDenied|Vérifiez vos identifiants et réessayez.|Check your credentials and try again.|Comprueba tus datos e inténtalo de nuevo.
+authTaken|Ce pseudonyme est indisponible. Choisissez-en un autre.|This username is unavailable. Choose another one.|Este seudónimo no está disponible. Elige otro.
+authExpired|La session a expiré. Veuillez vous reconnecter.|Your session has expired. Please sign in again.|La sesión ha caducado. Vuelve a iniciar sesión.
+authSlow|Trop de tentatives. Réessayez dans 5 minutes.|Too many attempts. Please try again in 5 minutes.|Demasiados intentos. Vuelve a intentarlo en 5 minutos.
+authError|Compte inaccessible pour le moment. Vérifiez votre connexion et réessayez.|Account unavailable. Check your connection and try again.|La cuenta no está disponible. Revisa tu conexión e inténtalo de nuevo.
+authConflict|Le compte a changé. Rechargez la page avant de réessayer.|The account has changed. Reload before trying again.|La cuenta ha cambiado. Recarga la página y vuelve a intentarlo.
+authOffline|La connexion au compte nécessite Internet. Les guides restent disponibles ici.|Signing in requires internet access. You can still use the guides here.|Necesitas Internet para iniciar sesión. Las guías siguen disponibles aquí.
+authWait|Veuillez patienter…|Please wait…|Espera un momento…
